@@ -1,0 +1,7 @@
+Sales Dashboard Insights:
+
+1.The West region leads in sales, with East and Central close behind, and South the lowest.
+
+2.Technology and Furniture drive overall sales, while Office Supplies remain stable across months.
+
+3.Sales trend upward over time with seasonal peaks, suggesting targeted promotions in high-demand periods could boost revenue.

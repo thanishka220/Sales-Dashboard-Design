@@ -1,0 +1,3960 @@
+Order Date,Region,Category,Sales
+2017-08-11,South,Furniture,261.96
+2017-08-11,South,Furniture,731.94
+2017-12-06,West,Office Supplies,14.62
+2016-11-10,South,Furniture,957.5775
+2016-11-10,South,Office Supplies,22.368
+2015-09-06,West,Furniture,48.86
+2015-09-06,West,Office Supplies,7.28
+2015-09-06,West,Technology,907.152
+2015-09-06,West,Office Supplies,18.504
+2015-09-06,West,Office Supplies,114.9
+2015-09-06,West,Furniture,1706.184
+2015-09-06,West,Technology,911.424
+2017-05-12,West,Office Supplies,407.976
+2015-11-11,Central,Office Supplies,665.88
+2017-09-12,Central,Office Supplies,19.46
+2017-09-12,Central,Office Supplies,60.34
+2017-08-12,Central,Technology,1097.544
+2017-08-12,Central,Furniture,190.92
+2018-10-09,Central,Technology,147.168
+2017-11-03,Central,Technology,45.98
+2017-11-03,Central,Office Supplies,17.46
+2017-11-12,East,Office Supplies,15.26
+2017-11-12,East,Technology,1029.95
+2015-05-12,West,Office Supplies,1113.024
+2015-05-12,West,Technology,167.968
+2017-04-06,South,Office Supplies,75.88
+2018-09-12,Central,Office Supplies,1.248
+2018-09-12,Central,Furniture,9.708
+2018-09-12,Central,Office Supplies,27.24
+2017-12-06,South,Office Supplies,208.16
+2017-12-06,South,Office Supplies,16.74
+2015-12-10,West,Office Supplies,14.9
+2015-12-10,West,Office Supplies,21.39
+2016-03-09,South,Office Supplies,200.984
+2017-05-04,Central,Office Supplies,158.368
+2018-06-11,West,Office Supplies,5.682
+2018-09-11,East,Furniture,96.53
+2017-06-09,Central,Office Supplies,77.88
+2017-01-12,Central,Office Supplies,23.92
+2017-03-11,Central,Office Supplies,75.96
+2017-03-11,Central,Office Supplies,27.24
+2016-02-03,West,Furniture,787.53
+2016-05-04,South,Office Supplies,157.794
+2017-12-06,East,Furniture,47.04
+2017-12-06,East,Office Supplies,30.84
+2017-12-06,East,Office Supplies,226.56
+2017-12-06,East,Office Supplies,115.02
+2017-12-06,East,Technology,68.04
+2018-05-11,West,Office Supplies,2.388
+2018-05-11,West,Office Supplies,243.992
+2017-06-11,West,Furniture,81.424
+2017-06-11,West,Furniture,238.56
+2018-02-02,East,Technology,59.97
+2018-02-02,East,Office Supplies,78.304
+2018-02-02,East,Office Supplies,21.456
+2017-05-09,East,Furniture,82.8
+2016-07-09,West,Office Supplies,671.93
+2017-05-12,Central,Technology,384.45
+2017-05-12,Central,Technology,149.97
+2017-05-12,Central,Furniture,1951.84
+2017-05-12,Central,Office Supplies,171.55
+2015-01-03,West,Furniture,457.568
+2017-11-05,West,Office Supplies,5.98
+2017-07-11,West,Office Supplies,27.68
+2015-08-09,Central,Office Supplies,9.936
+2015-08-09,Central,Technology,8159.952
+2015-08-09,Central,Office Supplies,275.928
+2015-08-09,Central,Furniture,1740.06
+2015-08-09,Central,Office Supplies,32.064
+2015-08-09,Central,Office Supplies,177.98
+2015-08-09,Central,Technology,143.976
+2015-05-08,West,Office Supplies,20.94
+2015-05-08,West,Office Supplies,110.96
+2015-05-08,West,Furniture,340.144
+2015-05-12,Central,Office Supplies,24.816
+2015-05-12,Central,Technology,408.744
+2016-12-10,East,Furniture,899.136
+2016-12-10,East,Technology,71.76
+2016-12-10,East,Office Supplies,51.84
+2016-12-10,East,Furniture,626.352
+2016-12-10,East,Office Supplies,19.9
+2018-06-11,East,Office Supplies,46.26
+2018-06-07,East,Office Supplies,2.946
+2018-06-07,East,Office Supplies,16.056
+2015-03-08,West,Furniture,218.75
+2015-03-08,West,Office Supplies,2.6
+2018-03-06,South,Furniture,35.168
+2018-09-12,West,Technology,444.768
+2018-01-12,Central,Office Supplies,83.92
+2018-01-12,Central,Technology,131.98
+2018-01-12,Central,Office Supplies,15.92
+2018-01-12,Central,Office Supplies,52.29
+2018-01-12,Central,Office Supplies,91.99
+2016-09-02,Central,Technology,20.8
+2016-02-01,East,Office Supplies,23.68
+2016-02-01,East,Furniture,452.45
+2016-02-01,East,Technology,62.982
+2016-02-01,East,Technology,1188.0
+2016-02-01,East,Technology,89.584
+2016-09-08,Central,Office Supplies,2.2
+2016-09-08,Central,Furniture,622.45
+2016-09-08,Central,Office Supplies,21.98
+2018-07-04,South,Furniture,233.86
+2018-07-04,South,Furniture,620.6145
+2018-07-04,South,Office Supplies,5.328
+2018-07-04,South,Furniture,258.072
+2018-07-04,South,Technology,617.976
+2018-12-11,West,Office Supplies,10.56
+2017-04-06,Central,Office Supplies,25.92
+2017-04-06,Central,Furniture,419.68
+2017-04-06,Central,Furniture,11.688
+2017-04-06,Central,Technology,31.984
+2017-04-06,Central,Furniture,177.225
+2017-04-06,Central,Furniture,4.044
+2017-04-06,Central,Office Supplies,7.408
+2015-01-06,Central,Furniture,2001.86
+2015-01-06,Central,Office Supplies,166.72
+2015-01-06,Central,Office Supplies,47.88
+2015-01-06,Central,Office Supplies,1503.25
+2015-01-06,Central,Office Supplies,25.92
+2017-10-12,West,Furniture,321.568
+2017-11-09,West,Office Supplies,7.61
+2017-11-09,West,Technology,3347.37
+2017-10-12,East,Office Supplies,80.58
+2017-10-12,East,Office Supplies,361.92
+2018-01-12,East,Technology,20.37
+2018-01-12,East,Office Supplies,221.55
+2018-01-12,East,Office Supplies,17.52
+2018-08-06,Central,Office Supplies,1.624
+2017-06-06,Central,Technology,328.224
+2016-10-11,West,Technology,79.9
+2018-09-12,East,Office Supplies,37.208
+2018-09-12,East,Office Supplies,57.576
+2016-02-11,West,Furniture,1038.84
+2016-04-05,East,Furniture,26.8
+2015-01-06,East,Office Supplies,45.48
+2015-01-06,East,Office Supplies,289.2
+2017-12-09,West,Furniture,15.136
+2017-12-09,West,Furniture,466.768
+2017-12-09,West,Furniture,15.232
+2017-12-09,West,Office Supplies,6.264
+2015-09-08,South,Technology,178.384
+2015-09-08,South,Office Supplies,15.552
+2015-04-11,East,Furniture,135.882
+2015-04-11,East,Technology,3991.98
+2015-04-11,East,Technology,275.94
+2015-04-11,East,Technology,360.0
+2015-04-11,East,Office Supplies,43.57
+2018-03-11,South,Furniture,15.992
+2016-01-09,West,Office Supplies,4.752
+2016-01-09,West,Technology,959.984
+2016-01-09,West,Office Supplies,14.368
+2015-12-07,West,Office Supplies,7.712
+2015-12-07,West,Furniture,698.352
+2018-08-07,East,Office Supplies,7.56
+2018-08-07,East,Office Supplies,24.56
+2018-08-07,East,Office Supplies,12.96
+2017-01-09,East,Technology,6.79
+2017-01-09,East,Office Supplies,24.56
+2017-01-09,East,Office Supplies,3.048
+2017-01-09,East,Office Supplies,49.12
+2017-01-09,East,Office Supplies,4355.168
+2017-08-04,East,Furniture,388.704
+2017-08-04,East,Office Supplies,8.26
+2017-08-04,East,Office Supplies,17.04
+2017-08-04,East,Office Supplies,34.4
+2018-08-03,South,Office Supplies,647.84
+2018-08-03,South,Office Supplies,20.7
+2016-03-12,East,Technology,482.34
+2016-03-12,East,Furniture,2.96
+2018-11-12,East,Office Supplies,23.36
+2018-11-12,East,Technology,39.98
+2015-07-06,Central,Office Supplies,12.462
+2017-08-09,Central,Office Supplies,35.952
+2017-08-09,Central,Furniture,2396.2656
+2017-08-09,Central,Office Supplies,131.136
+2017-08-09,Central,Technology,57.584
+2018-08-12,West,Technology,179.95
+2018-08-12,West,Technology,1199.976
+2018-08-12,West,Office Supplies,27.15
+2018-08-12,West,Furniture,1004.024
+2018-08-12,West,Office Supplies,9.68
+2018-08-12,West,Office Supplies,28.35
+2018-08-12,West,Office Supplies,55.98
+2018-08-12,West,Furniture,1336.829
+2018-08-12,West,Furniture,113.568
+2018-03-11,West,Office Supplies,139.86
+2018-03-11,West,Furniture,307.136
+2018-06-11,South,Office Supplies,5.78
+2018-04-03,West,Office Supplies,9.32
+2018-04-03,West,Office Supplies,15.25
+2015-12-09,East,Technology,69.99
+2018-01-10,Central,Office Supplies,6.672
+2017-06-06,East,Office Supplies,714.3
+2017-12-06,Central,Technology,1007.979
+2017-12-06,Central,Office Supplies,313.488
+2017-05-09,Central,Furniture,12.22
+2017-05-09,Central,Office Supplies,194.94
+2017-05-09,Central,Office Supplies,70.95
+2017-05-09,Central,Office Supplies,91.36
+2017-05-09,Central,Furniture,242.94
+2017-05-09,Central,Office Supplies,22.05
+2017-01-04,East,Office Supplies,59.52
+2017-01-04,East,Office Supplies,161.94
+2017-01-04,East,Office Supplies,263.88
+2017-01-04,East,Office Supplies,30.48
+2017-01-04,East,Office Supplies,9.84
+2017-01-04,East,Technology,35.12
+2015-12-02,West,Furniture,129.568
+2015-09-11,West,Office Supplies,340.92
+2015-09-11,West,Furniture,222.666
+2015-09-11,West,Technology,703.968
+2015-09-11,West,Office Supplies,92.52
+2015-09-11,West,Office Supplies,62.65
+2015-09-11,West,Office Supplies,94.85
+2017-12-07,West,Technology,95.76
+2015-06-10,West,Technology,9.09
+2018-10-06,West,Office Supplies,29.6
+2018-10-06,West,Furniture,514.165
+2018-10-06,West,Technology,279.96
+2015-09-06,Central,Technology,7.992
+2015-09-06,Central,Technology,63.984
+2015-09-06,Central,Office Supplies,70.368
+2017-09-05,West,Technology,93.98
+2018-12-11,East,Office Supplies,15.92
+2016-03-09,East,Office Supplies,36.336
+2016-03-09,East,Office Supplies,666.248
+2016-03-09,East,Office Supplies,52.512
+2016-07-11,West,Furniture,190.72
+2018-07-09,West,Furniture,47.94
+2017-10-07,West,Office Supplies,16.768
+2018-03-09,Central,Office Supplies,42.616
+2016-03-12,East,Office Supplies,10.752
+2016-07-12,South,Office Supplies,152.94
+2016-07-12,South,Furniture,283.92
+2015-01-02,Central,Technology,468.9
+2015-11-05,Central,Technology,58.112
+2015-11-05,Central,Technology,100.792
+2015-11-05,Central,Furniture,66.112
+2018-11-09,South,Furniture,34.504
+2015-03-03,South,Office Supplies,19.456
+2017-10-06,West,Office Supplies,20.7
+2017-10-06,West,Furniture,1335.68
+2017-10-06,West,Office Supplies,32.4
+2016-07-12,West,Office Supplies,3.96
+2016-07-12,West,Office Supplies,2.61
+2018-07-12,West,Technology,374.376
+2018-01-10,West,Office Supplies,91.84
+2018-01-10,West,Office Supplies,81.088
+2018-01-10,West,Office Supplies,19.44
+2018-01-10,West,Furniture,451.152
+2017-03-11,West,Office Supplies,8.82
+2016-10-09,West,Office Supplies,51.52
+2018-01-12,West,Technology,470.376
+2018-01-12,West,Technology,105.584
+2018-01-12,West,Office Supplies,31.152
+2018-01-12,West,Office Supplies,6.783
+2018-01-12,West,Technology,406.368
+2016-03-07,South,Furniture,70.98
+2016-03-07,South,Office Supplies,294.93
+2015-09-01,Central,Office Supplies,9.344
+2015-09-01,Central,Technology,31.2
+2015-08-08,West,Office Supplies,76.12
+2015-08-08,West,Technology,1199.976
+2015-08-08,West,Technology,445.96
+2015-08-08,West,Furniture,327.76
+2017-11-09,East,Office Supplies,8.448
+2017-11-09,East,Technology,728.946
+2017-11-12,West,Office Supplies,243.384
+2017-11-12,West,Technology,119.8
+2017-11-12,West,Technology,300.768
+2016-04-10,South,Furniture,392.94
+2018-10-06,Central,Technology,132.52
+2017-01-04,West,Office Supplies,31.56
+2017-01-04,West,Office Supplies,30.144
+2017-11-12,West,Furniture,14.8
+2017-11-12,West,Technology,302.376
+2017-11-12,West,Technology,316.0
+2017-04-11,South,Office Supplies,10.74
+2018-08-06,Central,Office Supplies,23.76
+2018-08-06,Central,Office Supplies,85.056
+2018-08-06,Central,Technology,381.576
+2018-09-06,Central,Furniture,23.976
+2018-09-06,Central,Furniture,108.925
+2018-09-06,Central,Office Supplies,36.352
+2018-05-12,Central,Office Supplies,61.44
+2018-05-12,Central,Office Supplies,38.9
+2018-05-12,Central,Technology,99.39
+2018-04-11,South,Technology,7999.98
+2018-04-11,South,Office Supplies,167.44
+2015-05-07,South,Technology,479.97
+2015-05-07,South,Office Supplies,14.62
+2015-05-07,South,Office Supplies,19.44
+2018-02-09,East,Furniture,15.072
+2017-04-11,West,Furniture,209.88
+2016-09-04,West,Furniture,369.912
+2015-12-09,South,Office Supplies,10.368
+2015-12-09,South,Office Supplies,166.84
+2015-12-09,South,Technology,15.216
+2015-02-12,East,Technology,119.96
+2015-02-12,East,Furniture,883.92
+2015-02-12,East,Office Supplies,46.72
+2015-05-04,East,Office Supplies,55.48
+2018-03-09,South,Office Supplies,24.448
+2015-01-07,West,Office Supplies,19.92
+2015-11-01,East,Furniture,9.94
+2015-02-06,West,Office Supplies,59.808
+2015-02-06,West,Furniture,73.32
+2015-07-10,East,Furniture,129.92
+2017-07-07,South,Office Supplies,45.584
+2017-03-12,East,Office Supplies,182.72
+2017-03-12,East,Furniture,400.032
+2017-03-12,East,Office Supplies,33.63
+2017-03-12,East,Furniture,542.646
+2017-03-12,East,Office Supplies,6.3
+2015-08-09,West,Technology,49.98
+2015-04-01,Central,Office Supplies,11.784
+2015-04-01,Central,Office Supplies,272.736
+2015-04-01,Central,Office Supplies,3.54
+2018-02-10,Central,Office Supplies,58.05
+2018-02-10,Central,Furniture,157.74
+2018-02-10,Central,Office Supplies,56.98
+2018-02-10,Central,Office Supplies,2.88
+2017-07-04,West,Technology,1199.976
+2016-07-12,West,Furniture,79.92
+2018-03-11,South,Office Supplies,12.39
+2016-08-02,East,Technology,107.982
+2016-03-10,East,Office Supplies,32.07
+2016-03-10,East,Technology,24.0
+2016-03-10,East,Furniture,35.49
+2016-03-10,East,Technology,47.984
+2016-12-12,West,Furniture,348.928
+2017-12-03,South,Office Supplies,12.96
+2015-01-11,West,Office Supplies,43.176
+2015-01-11,West,Technology,1983.968
+2016-03-02,Central,Furniture,28.4
+2016-03-02,Central,Technology,149.97
+2015-09-05,West,Technology,67.8
+2015-09-05,West,Technology,167.97
+2015-08-09,Central,Office Supplies,51.184
+2018-04-11,South,Office Supplies,9.664
+2017-07-03,Central,Technology,21.072
+2017-07-11,West,Office Supplies,37.44
+2017-07-11,West,Office Supplies,26.976
+2017-07-11,West,Office Supplies,11.36
+2017-07-11,West,Office Supplies,14.62
+2018-01-01,East,Furniture,48.896
+2015-07-02,East,Technology,115.36
+2015-03-08,East,Office Supplies,39.96
+2015-03-08,East,Office Supplies,102.3
+2015-03-08,East,Office Supplies,21.36
+2018-10-04,East,Office Supplies,7.61
+2018-10-04,East,Office Supplies,7.16
+2015-09-06,West,Office Supplies,7.36
+2015-09-06,West,Office Supplies,23.1
+2017-05-01,South,Technology,191.472
+2017-05-01,South,Office Supplies,5.248
+2017-05-01,South,Technology,59.184
+2015-10-01,South,Office Supplies,2.89
+2015-10-01,South,Furniture,51.94
+2015-06-04,East,Office Supplies,44.91
+2017-03-09,East,Office Supplies,1141.47
+2017-03-09,East,Technology,280.782
+2015-10-12,East,Office Supplies,11.36
+2015-10-12,East,Office Supplies,106.344
+2016-09-10,South,Office Supplies,30.84
+2015-09-12,West,Office Supplies,34.68
+2017-10-11,West,Office Supplies,155.82
+2017-10-11,West,Office Supplies,70.008
+2017-03-10,Central,Office Supplies,15.648
+2015-09-09,Central,Office Supplies,103.6
+2017-10-04,East,Office Supplies,8.904
+2018-11-11,Central,Office Supplies,10.44
+2018-11-11,Central,Office Supplies,18.336
+2017-08-04,West,Office Supplies,20.04
+2017-08-04,West,Office Supplies,64.96
+2017-08-04,West,Office Supplies,12.96
+2018-02-09,Central,Technology,1199.8
+2018-02-09,Central,Technology,1928.78
+2018-02-09,Central,Office Supplies,352.38
+2017-05-03,Central,Office Supplies,149.352
+2017-05-03,Central,Office Supplies,12.992
+2015-05-12,South,Office Supplies,24.56
+2016-11-04,East,Technology,85.14
+2016-11-04,East,Technology,21.99
+2016-11-04,East,Office Supplies,406.6
+2016-05-10,South,Office Supplies,46.2
+2016-05-10,South,Office Supplies,28.84
+2018-02-09,East,Office Supplies,12.192
+2018-05-11,West,Technology,159.99
+2018-03-04,East,Furniture,25.472
+2017-01-09,West,Office Supplies,21.88
+2018-09-04,East,Office Supplies,9.82
+2018-09-04,East,Office Supplies,35.97
+2018-09-04,East,Office Supplies,12.96
+2018-09-04,East,Office Supplies,191.6
+2018-09-04,East,Office Supplies,8.64
+2018-09-04,East,Office Supplies,501.81
+2018-05-10,East,Technology,160.93
+2018-05-10,East,Office Supplies,75.792
+2018-09-07,West,Office Supplies,1.08
+2018-07-01,Central,Technology,3059.982
+2016-09-12,Central,Office Supplies,34.02
+2017-03-10,East,Furniture,599.292
+2015-11-11,West,Office Supplies,3.392
+2015-11-11,West,Technology,559.984
+2015-11-11,West,Furniture,603.92
+2016-10-03,Central,Office Supplies,1.112
+2017-09-09,East,Office Supplies,14.624
+2016-06-11,West,Office Supplies,7.08
+2016-06-11,West,Office Supplies,4.401
+2018-01-08,Central,Technology,95.984
+2016-06-07,East,Furniture,13.96
+2016-06-07,East,Furniture,155.82
+2016-06-07,East,Technology,124.95
+2016-06-07,East,Office Supplies,601.65
+2017-11-01,East,Office Supplies,15.552
+2017-11-01,East,Office Supplies,63.312
+2017-11-01,East,Technology,15.588
+2015-11-07,East,Office Supplies,177.2
+2015-11-07,East,Technology,197.97
+2015-11-07,East,Furniture,854.94
+2015-11-07,East,Furniture,124.11
+2015-11-07,East,Office Supplies,14.4
+2017-06-09,East,Technology,31.86
+2017-06-09,East,Furniture,722.352
+2018-09-07,Central,Office Supplies,8.84
+2018-09-07,Central,Office Supplies,58.464
+2018-12-10,Central,Furniture,254.604
+2017-08-03,South,Technology,1363.96
+2017-08-03,South,Furniture,102.36
+2016-03-07,East,Furniture,168.464
+2016-03-07,East,Office Supplies,6.72
+2016-03-07,East,Furniture,282.888
+2016-04-04,East,Office Supplies,11.16
+2016-04-04,East,Furniture,108.4
+2016-04-04,East,Office Supplies,82.344
+2016-04-04,East,Office Supplies,9.088
+2018-10-12,West,Office Supplies,19.936
+2018-10-12,West,Office Supplies,65.568
+2017-01-10,West,Furniture,194.848
+2017-12-11,West,Office Supplies,6.27
+2017-12-11,West,Office Supplies,4.368
+2017-12-11,West,Technology,31.984
+2017-01-03,East,Furniture,836.592
+2017-01-03,East,Office Supplies,26.38
+2017-01-03,East,Office Supplies,362.92
+2017-01-03,East,Technology,4899.93
+2017-12-08,Central,Office Supplies,6.48
+2018-04-06,South,Furniture,31.984
+2018-04-06,South,Technology,71.984
+2016-06-12,West,Office Supplies,120.15
+2016-06-12,West,Technology,219.184
+2016-04-09,South,Office Supplies,279.9
+2016-04-09,South,Technology,619.95
+2016-04-09,South,Office Supplies,4.36
+2016-04-09,South,Office Supplies,15.28
+2016-02-03,Central,Office Supplies,10.16
+2016-02-03,Central,Office Supplies,101.88
+2017-12-04,South,Furniture,343.92
+2017-12-04,South,Office Supplies,40.99
+2017-12-04,South,Office Supplies,63.9
+2017-06-12,West,Office Supplies,19.44
+2017-05-06,East,Office Supplies,124.608
+2017-05-06,East,Office Supplies,7.56
+2017-11-12,South,Office Supplies,85.224
+2017-12-11,Central,Office Supplies,287.52
+2017-12-11,Central,Office Supplies,37.68
+2017-12-11,Central,Office Supplies,19.98
+2017-12-11,Central,Office Supplies,20.58
+2017-12-11,Central,Office Supplies,17.38
+2016-04-04,Central,Office Supplies,644.076
+2016-04-04,Central,Office Supplies,5.84
+2016-04-04,Central,Office Supplies,12.76
+2016-04-04,Central,Technology,10.95
+2016-04-04,Central,Technology,599.98
+2016-08-05,East,Furniture,8.352
+2017-02-07,West,Furniture,195.184
+2015-01-09,West,Office Supplies,53.94
+2015-03-03,East,Technology,9.99
+2015-03-03,East,Office Supplies,125.76
+2015-03-03,East,Office Supplies,25.32
+2015-04-05,Central,Office Supplies,46.8
+2016-02-11,West,Technology,447.93
+2018-08-12,East,Furniture,109.48
+2018-08-12,East,Office Supplies,272.94
+2018-08-12,East,Office Supplies,19.44
+2018-08-12,East,Office Supplies,31.92
+2015-10-03,Central,Office Supplies,22.38
+2017-01-12,East,Furniture,172.5
+2017-01-12,East,Technology,179.97
+2017-08-04,Central,Technology,431.928
+2017-08-04,Central,Furniture,95.984
+2017-08-04,Central,Office Supplies,1088.792
+2018-01-08,South,Technology,271.96
+2018-09-09,East,Furniture,141.372
+2018-09-09,East,Office Supplies,3.036
+2018-09-09,East,Office Supplies,4.503
+2018-09-09,East,Office Supplies,4.672
+2018-09-09,East,Technology,95.88
+2018-09-09,East,Furniture,17.024
+2018-09-09,East,Technology,258.696
+2018-09-09,East,Technology,1931.958
+2015-12-07,West,Office Supplies,249.75
+2015-12-07,West,Technology,255.936
+2017-04-12,East,Furniture,113.79
+2017-04-12,East,Technology,78.15
+2017-04-12,East,Office Supplies,1.728
+2017-04-12,East,Office Supplies,40.56
+2017-04-12,East,Office Supplies,182.94
+2017-04-12,East,Office Supplies,193.86
+2018-06-11,West,Office Supplies,15.28
+2018-06-11,West,Furniture,8.73
+2018-06-11,West,Office Supplies,5.68
+2015-11-08,West,Furniture,12.35
+2015-11-08,West,Office Supplies,40.97
+2015-11-08,West,Office Supplies,22.96
+2015-12-12,West,Furniture,764.688
+2015-12-12,West,Furniture,3610.848
+2015-12-12,West,Furniture,254.9745
+2016-04-07,Central,Technology,1099.96
+2018-10-03,East,Office Supplies,5.248
+2018-10-03,East,Technology,35.91
+2018-10-03,East,Furniture,6.696
+2018-10-03,East,Furniture,43.872
+2018-07-07,East,Office Supplies,17.472
+2017-01-10,Central,Technology,69.9
+2017-01-10,Central,Furniture,41.85
+2018-02-09,West,Office Supplies,6.57
+2018-04-06,South,Office Supplies,12.48
+2017-02-05,Central,Office Supplies,86.352
+2015-08-09,South,Technology,32.97
+2015-08-09,South,Technology,83.88
+2017-05-09,Central,Technology,278.4
+2018-09-04,South,Office Supplies,15.12
+2018-09-04,South,Office Supplies,17.43
+2018-09-04,South,Office Supplies,251.64
+2016-06-12,Central,Office Supplies,2.772
+2016-04-07,East,Office Supplies,15.48
+2017-10-11,West,Office Supplies,13.216
+2017-10-11,West,Office Supplies,32.4
+2017-08-12,Central,Technology,114.95
+2016-04-10,West,Office Supplies,26.96
+2018-03-07,South,Furniture,23.99
+2018-03-07,South,Technology,287.97
+2017-09-12,East,Office Supplies,3.69
+2017-09-12,East,Office Supplies,122.12
+2018-10-12,East,Technology,14.2
+2015-01-07,South,Technology,575.92
+2015-01-07,South,Office Supplies,5.184
+2018-03-02,East,Office Supplies,5.229
+2018-03-02,East,Office Supplies,285.552
+2018-03-03,South,Office Supplies,72.8
+2018-09-10,South,Office Supplies,10.816
+2018-02-06,East,Technology,2.97
+2018-02-06,East,Office Supplies,27.44
+2015-06-05,West,Office Supplies,140.736
+2018-02-04,West,Furniture,25.11
+2018-02-01,South,Technology,695.7
+2018-02-01,South,Office Supplies,15.66
+2018-02-01,South,Office Supplies,28.854
+2015-03-10,Central,Furniture,258.279
+2018-04-05,West,Technology,183.96
+2018-04-05,West,Office Supplies,17.61
+2018-04-05,West,Furniture,300.904
+2015-05-07,Central,Office Supplies,220.776
+2015-05-07,Central,Office Supplies,281.424
+2017-05-05,South,Office Supplies,79.14
+2018-10-11,West,Office Supplies,38.388
+2018-10-11,West,Technology,95.994
+2018-10-11,West,Technology,239.952
+2018-10-11,West,Technology,201.584
+2018-10-11,West,Furniture,899.136
+2018-08-07,West,Furniture,145.9
+2018-07-03,East,Technology,49.08
+2015-01-04,West,Office Supplies,29.6
+2015-01-04,West,Office Supplies,17.088
+2015-04-08,West,Office Supplies,1089.75
+2015-04-08,West,Office Supplies,447.84
+2015-04-08,West,Office Supplies,16.4
+2015-04-08,West,Technology,399.96
+2015-04-08,West,Office Supplies,158.9
+2015-04-08,West,Office Supplies,13.184
+2017-03-09,Central,Furniture,83.952
+2017-05-02,South,Office Supplies,80.98
+2017-05-02,South,Office Supplies,348.84
+2017-05-02,South,Office Supplies,9.45
+2017-05-02,South,Furniture,18.84
+2017-05-02,South,Furniture,239.98
+2017-05-02,South,Office Supplies,167.96
+2017-05-02,South,Technology,104.85
+2017-05-02,South,Technology,484.83
+2017-05-02,South,Office Supplies,122.97
+2017-05-02,South,Office Supplies,154.44
+2017-05-02,South,Office Supplies,342.37
+2018-03-07,South,Office Supplies,9.552
+2018-09-10,Central,Furniture,652.45
+2018-09-10,Central,Furniture,66.645
+2017-01-11,South,Technology,21.8
+2017-01-11,South,Office Supplies,251.79
+2015-06-04,East,Office Supplies,10.304
+2015-06-04,East,Furniture,154.764
+2015-06-04,East,Technology,116.784
+2017-02-09,East,Office Supplies,75.48
+2017-02-09,East,Furniture,39.98
+2018-04-11,Central,Office Supplies,23.68
+2017-09-07,East,Furniture,408.006
+2017-09-07,East,Furniture,165.28
+2018-12-04,East,Office Supplies,29.7
+2018-12-04,East,Office Supplies,39.96
+2018-05-08,South,Office Supplies,13.76
+2016-01-10,West,Office Supplies,139.424
+2016-01-05,West,Technology,88.752
+2018-12-06,South,Office Supplies,91.2
+2018-12-06,South,Furniture,452.94
+2015-04-05,East,Furniture,27.46
+2016-01-12,West,Office Supplies,55.424
+2017-11-03,East,Furniture,244.006
+2015-08-08,West,Furniture,121.376
+2015-08-08,West,Technology,95.976
+2018-09-12,Central,Furniture,872.94
+2018-09-12,Central,Office Supplies,41.54
+2018-09-12,Central,Office Supplies,12.96
+2018-11-07,West,Office Supplies,8.67
+2016-01-12,Central,Furniture,6.688
+2017-02-12,West,Office Supplies,25.92
+2017-02-12,West,Office Supplies,40.46
+2017-02-12,West,Office Supplies,33.87
+2016-03-11,West,Technology,1212.848
+2016-03-11,West,Technology,89.97
+2016-03-11,West,Furniture,42.6
+2018-04-09,Central,Office Supplies,10.192
+2018-04-09,Central,Office Supplies,16.784
+2018-04-09,Central,Office Supplies,13.12
+2018-12-11,Central,Office Supplies,16.056
+2018-12-11,Central,Office Supplies,223.056
+2018-12-11,Central,Office Supplies,540.048
+2016-01-08,West,Office Supplies,6.72
+2016-01-08,West,Furniture,1004.976
+2018-10-12,Central,Office Supplies,34.5
+2018-12-09,West,Furniture,8.36
+2018-11-12,East,Furniture,63.686
+2018-10-12,West,Furniture,1669.6
+2015-03-02,West,Office Supplies,83.84
+2015-03-02,West,Office Supplies,13.272
+2018-11-02,West,Office Supplies,21.336
+2016-06-12,West,Furniture,206.112
+2016-06-12,West,Office Supplies,19.92
+2016-06-12,West,Office Supplies,198.272
+2016-06-12,West,Office Supplies,247.104
+2016-06-12,West,Office Supplies,86.304
+2016-07-11,East,Office Supplies,26.18
+2016-07-11,East,Office Supplies,7.3
+2017-04-12,East,Office Supplies,212.88
+2018-10-02,West,Furniture,203.983
+2015-11-03,East,Furniture,8.32
+2015-11-03,East,Office Supplies,10.464
+2015-04-02,West,Office Supplies,82.896
+2015-04-02,West,Office Supplies,34.24
+2015-06-07,East,Technology,559.992
+2015-03-05,Central,Office Supplies,21.56
+2016-06-02,West,Office Supplies,5.28
+2018-04-09,East,Technology,91.96
+2017-09-05,East,Office Supplies,9.344
+2017-09-05,East,Office Supplies,79.36
+2017-09-04,West,Office Supplies,35.352
+2015-04-04,West,Office Supplies,18.9
+2018-05-09,West,Office Supplies,2.78
+2016-09-11,East,Office Supplies,11.352
+2015-04-03,South,Office Supplies,354.9
+2018-11-06,West,Office Supplies,122.97
+2016-09-08,East,Technology,307.98
+2016-09-08,East,Furniture,382.806
+2016-09-08,East,Office Supplies,41.96
+2016-09-08,East,Office Supplies,1217.568
+2016-09-08,East,Furniture,47.04
+2016-09-08,East,Furniture,6.16
+2016-09-08,East,Technology,979.95
+2016-09-08,East,Office Supplies,143.7
+2016-09-08,East,Office Supplies,10.65
+2016-09-08,East,Technology,247.8
+2017-12-05,South,Office Supplies,10.96
+2018-08-05,East,Furniture,47.992
+2017-08-05,East,Furniture,211.96
+2017-11-12,South,Office Supplies,6.672
+2016-10-08,Central,Office Supplies,3.75
+2016-10-08,Central,Office Supplies,41.4
+2016-10-08,Central,Office Supplies,29.79
+2017-10-09,East,Office Supplies,59.48
+2017-10-09,East,Office Supplies,6.69
+2018-08-07,West,Furniture,198.46
+2018-08-07,West,Office Supplies,786.48
+2018-08-07,West,Office Supplies,23.168
+2018-08-07,West,Technology,50.0
+2017-08-05,East,Office Supplies,1006.056
+2017-08-05,East,Office Supplies,10.688
+2017-08-05,East,Office Supplies,10.368
+2017-08-05,East,Office Supplies,25.12
+2017-08-05,East,Technology,58.112
+2016-01-11,East,Technology,35.36
+2016-01-11,East,Office Supplies,3.168
+2015-12-05,Central,Furniture,34.79
+2016-10-01,East,Furniture,1018.104
+2018-03-07,Central,Technology,167.968
+2016-11-12,South,Office Supplies,196.62
+2015-07-09,East,Office Supplies,64.784
+2015-07-09,East,Technology,32.382
+2015-07-09,East,Furniture,42.368
+2015-07-09,East,Technology,399.54
+2017-07-11,West,Furniture,14.82
+2018-10-12,East,Office Supplies,10.368
+2018-10-12,East,Furniture,310.88
+2018-09-12,Central,Office Supplies,33.45
+2018-09-12,Central,Office Supplies,10.4
+2015-03-06,West,Furniture,515.88
+2015-02-02,West,Office Supplies,12.35
+2017-08-03,West,Office Supplies,9.702
+2018-08-09,Central,Furniture,765.625
+2018-07-10,West,Furniture,307.666
+2017-07-02,South,Technology,100.0
+2017-07-02,South,Office Supplies,7.83
+2017-10-07,Central,Office Supplies,338.04
+2017-10-07,Central,Office Supplies,154.24
+2016-03-09,West,Office Supplies,31.44
+2016-03-09,West,Technology,17.9
+2016-03-09,West,Technology,129.45
+2015-09-08,West,Office Supplies,20.88
+2015-06-06,East,Office Supplies,13.36
+2018-02-12,West,Office Supplies,559.62
+2018-02-12,West,Office Supplies,109.92
+2018-02-12,West,Office Supplies,8.56
+2016-08-12,Central,Office Supplies,360.712
+2016-08-12,Central,Technology,1718.4
+2015-11-05,Central,Technology,46.864
+2015-05-01,East,Office Supplies,19.536
+2016-05-09,West,Furniture,411.332
+2016-05-09,West,Office Supplies,28.752
+2016-05-09,West,Furniture,293.199
+2017-04-08,South,Office Supplies,35.06
+2017-04-08,South,Office Supplies,4.13
+2017-04-08,South,Furniture,109.8
+2017-04-08,South,Office Supplies,9.82
+2018-02-03,Central,Office Supplies,6.976
+2018-02-03,Central,Office Supplies,12.222
+2017-11-11,East,Technology,59.97
+2017-11-11,East,Office Supplies,83.36
+2016-09-07,East,Office Supplies,6.58
+2016-09-07,East,Office Supplies,122.94
+2015-01-12,Central,Furniture,2807.84
+2015-01-12,Central,Office Supplies,46.64
+2015-08-12,Central,Office Supplies,60.416
+2017-05-09,Central,Office Supplies,107.94
+2017-07-07,West,Furniture,215.65
+2017-08-08,Central,Office Supplies,11.168
+2017-08-08,Central,Office Supplies,53.952
+2017-11-02,Central,Technology,69.93
+2015-09-06,South,Furniture,1441.3
+2016-04-06,West,Office Supplies,7.38
+2016-04-06,West,Office Supplies,9.26
+2017-08-02,South,Technology,1127.976
+2016-05-11,South,Furniture,207.0
+2018-01-08,Central,Technology,1439.982
+2018-01-08,Central,Office Supplies,36.288
+2015-01-08,South,Office Supplies,17.544
+2015-01-08,South,Furniture,44.128
+2015-01-08,South,Office Supplies,62.92
+2015-01-08,South,Office Supplies,78.304
+2016-09-02,Central,Office Supplies,40.096
+2016-09-02,Central,Furniture,40.784
+2018-12-01,East,Office Supplies,40.08
+2018-12-01,East,Furniture,37.68
+2018-10-09,West,Furniture,362.352
+2018-10-09,West,Office Supplies,7.184
+2018-12-05,Central,Office Supplies,127.92
+2018-12-05,Central,Office Supplies,34.24
+2016-03-09,East,Office Supplies,137.62
+2016-03-09,East,Technology,100.49
+2015-12-11,Central,Office Supplies,49.632
+2018-12-11,East,Technology,370.782
+2015-04-06,East,Office Supplies,16.224
+2017-10-03,East,Furniture,176.784
+2016-05-03,East,Office Supplies,29.34
+2016-05-03,East,Furniture,383.607
+2016-05-03,East,Office Supplies,563.4
+2018-02-12,South,Office Supplies,34.65
+2018-03-10,Central,Office Supplies,1793.98
+2016-03-02,West,Furniture,136.92
+2018-03-07,Central,Office Supplies,273.896
+2018-03-07,Central,Technology,597.132
+2016-08-11,East,Office Supplies,11.65
+2016-03-10,East,Office Supplies,15.008
+2017-08-07,Central,Technology,863.64
+2017-08-07,Central,Office Supplies,47.616
+2018-05-12,West,Office Supplies,92.94
+2018-09-03,West,Technology,199.98
+2017-09-06,West,Technology,177.48
+2018-06-08,South,Furniture,145.74
+2018-06-08,South,Furniture,15.4
+2017-08-07,West,Office Supplies,19.968
+2017-08-07,West,Office Supplies,33.488
+2017-08-07,West,Office Supplies,8.736
+2017-08-07,West,Furniture,662.88
+2018-02-09,East,Office Supplies,23.1
+2018-02-09,East,Furniture,11.54
+2018-02-09,East,Furniture,254.526
+2018-02-09,East,Office Supplies,12.98
+2018-02-09,East,Office Supplies,26.432
+2018-02-09,East,Technology,197.97
+2018-02-09,East,Office Supplies,18.9
+2018-02-09,East,Furniture,1282.41
+2018-02-09,East,Office Supplies,4.92
+2018-02-09,East,Technology,238.0
+2018-02-09,East,Technology,167.97
+2018-02-09,East,Office Supplies,17.12
+2018-10-09,Central,Office Supplies,16.2
+2018-10-09,Central,Office Supplies,33.99
+2018-10-09,Central,Technology,296.85
+2018-10-09,Central,Technology,112.8
+2018-10-09,Central,Office Supplies,13.71
+2018-10-09,Central,Office Supplies,24.9
+2018-10-09,Central,Office Supplies,286.29
+2018-10-09,Central,Office Supplies,24.18
+2018-06-05,Central,Office Supplies,6.408
+2018-06-05,Central,Technology,408.744
+2016-08-05,West,Office Supplies,5.248
+2015-03-12,Central,Technology,479.96
+2016-09-11,Central,Office Supplies,17.22
+2016-09-11,Central,Furniture,1024.38
+2016-09-11,Central,Office Supplies,26.22
+2016-09-11,Central,Office Supplies,17.34
+2018-02-12,Central,Office Supplies,294.62
+2018-02-12,Central,Furniture,8.752
+2015-06-02,South,Office Supplies,15.0
+2015-06-02,South,Technology,161.61
+2015-06-02,South,Technology,144.95
+2018-11-04,West,Technology,199.95
+2018-11-04,West,Office Supplies,41.86
+2018-11-04,Central,Office Supplies,11.364
+2018-03-08,Central,Furniture,183.372
+2016-11-12,Central,Technology,159.984
+2016-11-12,Central,Office Supplies,46.344
+2017-08-09,West,Office Supplies,33.024
+2017-08-09,West,Office Supplies,67.136
+2017-09-12,Central,Office Supplies,9.392
+2017-09-12,Central,Office Supplies,9.328
+2016-02-10,West,Office Supplies,57.504
+2016-11-07,East,Furniture,289.8
+2016-11-07,East,Office Supplies,2.502
+2016-11-07,East,Office Supplies,6.48
+2016-11-07,East,Furniture,341.488
+2016-11-07,East,Office Supplies,11.12
+2016-11-07,East,Furniture,25.344
+2017-01-12,Central,Furniture,17.31
+2018-07-11,West,Technology,59.97
+2018-07-11,West,Technology,761.544
+2015-01-12,West,Furniture,58.2
+2018-12-09,East,Office Supplies,39.9
+2018-12-09,East,Office Supplies,90.86
+2018-12-09,East,Office Supplies,94.85
+2018-07-09,West,Office Supplies,37.68
+2018-07-09,West,Technology,279.944
+2015-10-03,West,Office Supplies,636.408
+2015-10-03,West,Office Supplies,83.168
+2016-12-10,East,Furniture,209.67
+2018-07-01,South,Office Supplies,2.808
+2018-09-11,West,Furniture,215.976
+2018-01-12,East,Office Supplies,104.68
+2018-01-12,East,Technology,62.958
+2016-04-10,East,Furniture,64.944
+2016-04-10,East,Office Supplies,20.736
+2015-06-06,East,Office Supplies,149.544
+2015-06-06,East,Office Supplies,17.14
+2015-06-06,East,Furniture,991.764
+2017-01-09,East,Office Supplies,30.48
+2017-01-09,East,Technology,23.988
+2017-01-09,East,Office Supplies,16.688
+2015-12-12,West,Furniture,43.31
+2017-03-09,Central,Office Supplies,8.808
+2017-07-01,West,Office Supplies,34.58
+2015-01-08,West,Office Supplies,19.752
+2017-07-05,East,Office Supplies,85.232
+2017-07-05,East,Office Supplies,44.4
+2017-07-05,East,Furniture,442.764
+2017-07-05,East,Technology,3999.95
+2017-07-05,East,Technology,199.95
+2017-07-05,East,Furniture,63.68
+2018-01-08,West,Office Supplies,54.896
+2018-10-08,Central,Office Supplies,70.08
+2018-10-08,Central,Furniture,121.3
+2018-10-08,Central,Technology,1454.49
+2017-10-12,West,Office Supplies,153.552
+2017-10-12,West,Office Supplies,65.34
+2017-10-12,West,Office Supplies,123.92
+2017-10-12,West,Office Supplies,35.1
+2017-10-12,West,Technology,44.75
+2017-01-12,South,Office Supplies,4.704
+2015-01-06,South,Furniture,22.2
+2015-01-06,South,Technology,881.93
+2016-06-09,West,Office Supplies,6.096
+2016-06-09,West,Furniture,191.82
+2017-10-09,South,Office Supplies,67.56
+2018-01-10,West,Office Supplies,1.44
+2018-01-10,West,Office Supplies,61.776
+2018-01-10,West,Office Supplies,241.96
+2018-01-10,West,Furniture,108.608
+2016-06-12,East,Technology,485.94
+2016-06-12,East,Office Supplies,37.376
+2016-06-12,East,Furniture,70.686
+2017-01-10,East,Furniture,330.588
+2018-09-07,Central,Office Supplies,228.92
+2018-05-12,East,Technology,205.03
+2016-08-11,West,Office Supplies,5.0
+2016-08-11,West,Technology,371.97
+2018-06-02,South,Furniture,359.97
+2018-12-10,South,Office Supplies,7.968
+2018-02-12,South,Office Supplies,47.96
+2016-06-03,West,Furniture,435.26
+2016-06-03,West,Technology,1119.984
+2015-03-10,West,Furniture,143.432
+2015-03-10,West,Furniture,122.352
+2017-03-09,East,Office Supplies,48.16
+2016-05-03,Central,Technology,23.92
+2016-05-03,Central,Office Supplies,60.69
+2017-05-05,South,Office Supplies,14.352
+2018-01-06,East,Office Supplies,17.48
+2018-10-06,West,Office Supplies,16.4
+2018-08-01,West,Furniture,892.98
+2016-01-11,East,Technology,4.95
+2016-01-11,East,Office Supplies,13.52
+2016-01-11,East,Furniture,259.7
+2016-01-11,East,Technology,42.95
+2016-01-11,East,Technology,1399.93
+2016-01-11,East,Technology,503.96
+2016-06-08,Central,Office Supplies,27.216
+2018-05-11,East,Technology,390.75
+2018-11-06,West,Furniture,280.792
+2018-11-06,West,Office Supplies,68.448
+2018-11-06,West,Office Supplies,88.04
+2018-11-06,West,Office Supplies,15.872
+2018-11-06,West,Office Supplies,215.592
+2018-10-12,East,Office Supplies,10.86
+2018-10-12,East,Office Supplies,426.79
+2017-10-11,South,Office Supplies,41.86
+2018-02-12,West,Office Supplies,9.024
+2018-02-12,West,Office Supplies,69.456
+2018-02-12,West,Office Supplies,10.86
+2018-02-12,West,Office Supplies,79.47
+2018-02-12,West,Office Supplies,10.08
+2018-10-02,East,Office Supplies,23.12
+2018-07-07,East,Technology,252.0
+2017-07-07,Central,Furniture,60.288
+2017-07-07,Central,Office Supplies,2.632
+2017-07-07,Central,Office Supplies,23.688
+2017-07-07,Central,Furniture,253.372
+2016-06-12,West,Office Supplies,32.75
+2017-06-05,East,Office Supplies,7.216
+2017-06-05,East,Office Supplies,49.568
+2017-06-05,East,Furniture,54.712
+2016-12-12,West,Office Supplies,7.86
+2016-12-12,West,Office Supplies,24.448
+2016-06-12,East,Office Supplies,6.48
+2016-06-12,East,Office Supplies,41.86
+2016-06-12,East,Technology,1619.91
+2016-06-12,East,Furniture,113.92
+2018-09-09,South,Office Supplies,628.81
+2018-09-09,South,Office Supplies,56.45
+2018-01-04,Central,Office Supplies,94.2
+2018-01-04,Central,Office Supplies,28.4
+2018-07-10,West,Technology,1115.91
+2018-07-10,West,Technology,128.744
+2018-07-10,West,Technology,79.92
+2015-01-08,East,Office Supplies,5.68
+2016-07-06,West,Office Supplies,7.52
+2015-12-11,West,Office Supplies,11.96
+2015-12-11,West,Furniture,629.064
+2016-06-07,East,Furniture,301.96
+2018-12-10,West,Technology,595.0
+2018-12-10,West,Office Supplies,79.872
+2018-09-11,West,Office Supplies,63.56
+2018-09-11,West,Technology,99.99
+2017-11-06,Central,Office Supplies,1.344
+2017-11-06,Central,Office Supplies,8.272
+2017-11-06,Central,Furniture,12.544
+2018-03-07,West,Furniture,545.85
+2017-05-11,West,Office Supplies,29.12
+2016-11-07,West,Office Supplies,29.97
+2016-11-07,West,Office Supplies,98.352
+2018-03-12,East,Office Supplies,83.92
+2018-03-12,East,Office Supplies,14.624
+2018-03-12,East,Technology,136.99
+2018-03-12,East,Office Supplies,3.15
+2018-04-05,South,Office Supplies,9.11
+2018-04-05,South,Office Supplies,571.44
+2018-04-05,South,Office Supplies,32.4
+2018-04-05,South,Office Supplies,16.91
+2017-03-11,West,Furniture,217.584
+2017-03-11,West,Technology,82.95
+2017-03-11,West,Office Supplies,87.71
+2017-03-11,West,Office Supplies,1101.48
+2018-04-09,West,Furniture,1322.352
+2016-02-01,East,Office Supplies,85.52
+2016-02-01,East,Office Supplies,9.84
+2016-02-01,East,Office Supplies,20.04
+2016-09-10,East,Technology,631.96
+2016-09-10,East,Office Supplies,23.92
+2017-10-09,Central,Furniture,300.93
+2017-10-09,Central,Technology,719.96
+2016-02-07,Central,Office Supplies,32.784
+2018-02-03,West,Technology,196.776
+2018-02-03,West,Technology,479.94
+2018-02-12,South,Office Supplies,45.66
+2017-11-11,Central,Technology,95.968
+2017-11-11,Central,Furniture,47.992
+2015-05-09,East,Office Supplies,264.32
+2018-02-05,East,Furniture,129.93
+2016-06-04,Central,Office Supplies,42.048
+2016-06-04,Central,Technology,25.488
+2016-06-04,Central,Office Supplies,6.9
+2016-06-04,Central,Office Supplies,9.648
+2016-06-04,Central,Office Supplies,7.968
+2016-06-09,West,Technology,46.32
+2017-08-09,East,Furniture,173.94
+2017-08-09,East,Office Supplies,14.76
+2017-08-10,Central,Furniture,51.712
+2018-01-11,West,Office Supplies,25.12
+2018-01-11,West,Furniture,2665.62
+2018-07-09,East,Office Supplies,478.08
+2017-12-08,Central,Technology,1399.944
+2018-09-07,Central,Furniture,526.45
+2016-03-11,Central,Office Supplies,6.608
+2017-05-05,West,Office Supplies,5.98
+2017-05-05,West,Technology,246.168
+2017-08-09,Central,Furniture,14.136
+2017-08-09,Central,Furniture,601.47
+2017-04-06,East,Office Supplies,14.94
+2017-04-06,East,Technology,1349.85
+2017-04-06,East,Furniture,136.784
+2017-04-06,East,Furniture,61.12
+2017-04-03,West,Office Supplies,16.99
+2018-01-04,West,Office Supplies,5.78
+2018-01-04,West,Office Supplies,121.68
+2015-03-12,Central,Office Supplies,25.92
+2016-10-09,Central,Office Supplies,14.94
+2016-05-07,South,Furniture,4.928
+2016-05-07,South,Office Supplies,7.23
+2018-12-06,East,Office Supplies,19.04
+2018-12-06,East,Office Supplies,13.128
+2018-12-06,East,Office Supplies,64.14
+2018-12-06,East,Furniture,858.24
+2015-07-09,Central,Furniture,57.69
+2015-07-09,Central,Office Supplies,42.81
+2015-07-09,Central,Office Supplies,12.96
+2015-07-09,Central,Furniture,821.88
+2015-07-09,Central,Technology,104.85
+2017-01-05,South,Office Supplies,3.984
+2017-01-05,South,Furniture,370.62
+2017-01-05,South,Office Supplies,2.742
+2017-01-10,Central,Technology,79.512
+2017-01-10,Central,Office Supplies,28.352
+2015-09-09,East,Office Supplies,166.44
+2015-09-09,East,Furniture,785.88
+2015-09-09,East,Office Supplies,26.2
+2015-09-09,East,Office Supplies,1325.85
+2018-03-12,West,Office Supplies,166.44
+2017-06-09,South,Office Supplies,95.952
+2017-06-09,South,Office Supplies,3.204
+2017-04-08,Central,Office Supplies,3.98
+2016-12-11,West,Office Supplies,15.7
+2018-04-12,East,Office Supplies,5.346
+2017-07-02,East,Office Supplies,30.352
+2018-11-07,East,Technology,132.6
+2016-11-12,South,Office Supplies,12.828
+2018-09-10,East,Furniture,45.888
+2016-01-12,West,Office Supplies,13.9
+2015-04-12,East,Technology,129.98
+2015-07-09,East,Technology,377.97
+2015-06-12,Central,Furniture,23.976
+2015-04-11,South,Office Supplies,8.376
+2015-04-11,South,Office Supplies,58.24
+2015-04-10,West,Office Supplies,14.45
+2015-04-10,West,Office Supplies,95.648
+2018-07-11,East,Technology,359.97
+2018-07-11,East,Furniture,350.352
+2015-02-07,East,Technology,73.98
+2015-02-07,East,Office Supplies,5.58
+2015-04-11,West,Furniture,35.34
+2018-07-08,South,Technology,79.992
+2015-12-05,East,Furniture,700.056
+2016-04-12,South,Office Supplies,8.226
+2015-08-06,West,Furniture,585.552
+2015-08-08,West,Office Supplies,423.28
+2017-11-06,East,Technology,239.97
+2017-11-03,South,Furniture,76.92
+2017-11-03,South,Office Supplies,481.32
+2018-12-10,West,Technology,0.99
+2018-12-10,West,Office Supplies,101.84
+2016-02-04,Central,Office Supplies,32.192
+2016-02-04,Central,Technology,50.12
+2016-02-04,Central,Technology,47.976
+2017-03-09,Central,Office Supplies,54.5
+2018-10-12,South,Furniture,19.104
+2018-11-11,East,Office Supplies,10.368
+2018-06-05,East,Office Supplies,59.2
+2017-11-11,Central,Technology,257.98
+2017-05-11,East,Technology,23.988
+2017-09-10,East,Technology,23.976
+2015-02-12,Central,Furniture,58.36
+2015-02-12,Central,Office Supplies,16.464
+2015-02-12,Central,Furniture,39.96
+2015-12-04,West,Technology,1075.088
+2015-12-04,West,Technology,438.368
+2015-12-04,West,Office Supplies,18.088
+2015-12-04,West,Furniture,308.499
+2016-01-11,West,Office Supplies,7.88
+2018-03-11,West,Furniture,41.37
+2016-12-05,West,Office Supplies,12.84
+2016-12-05,West,Office Supplies,25.68
+2016-07-09,Central,Furniture,47.516
+2016-01-09,East,Office Supplies,114.6
+2016-01-09,East,Furniture,60.74
+2016-01-09,East,Furniture,124.36
+2016-01-09,East,Office Supplies,1088.76
+2017-05-05,West,Office Supplies,6.72
+2017-05-05,West,Furniture,298.776
+2015-01-11,West,Office Supplies,443.92
+2015-01-11,West,Technology,155.976
+2018-11-11,West,Office Supplies,10.89
+2018-11-11,West,Office Supplies,19.44
+2018-11-11,West,Office Supplies,121.6
+2017-09-06,South,Technology,695.7
+2016-03-09,East,Office Supplies,120.33
+2018-10-09,Central,Office Supplies,762.594
+2018-08-04,South,Furniture,56.28
+2018-08-04,South,Office Supplies,2690.97
+2017-02-06,East,Office Supplies,64.784
+2018-12-08,South,Office Supplies,20.736
+2017-10-11,East,Office Supplies,14.72
+2017-10-11,East,Office Supplies,38.976
+2018-12-06,South,Furniture,17.088
+2017-11-11,West,Furniture,6.96
+2018-02-11,West,Office Supplies,23.85
+2017-04-01,South,Technology,959.968
+2016-12-09,East,Technology,479.984
+2016-12-09,East,Office Supplies,12.6
+2018-11-09,South,Office Supplies,184.66
+2017-12-06,Central,Office Supplies,23.12
+2018-03-11,Central,Office Supplies,8.56
+2018-03-11,Central,Office Supplies,52.4
+2018-03-11,Central,Office Supplies,14.94
+2016-05-11,South,Office Supplies,387.136
+2016-12-10,Central,Technology,135.72
+2016-12-10,Central,Office Supplies,12.56
+2016-12-10,Central,Technology,263.96
+2015-02-09,East,Office Supplies,19.9
+2015-02-09,East,Furniture,70.71
+2018-10-07,South,Furniture,18.84
+2018-04-06,Central,Office Supplies,8.64
+2016-08-08,West,Office Supplies,6.608
+2016-08-08,West,Office Supplies,7.28
+2016-08-08,West,Furniture,144.784
+2017-06-12,West,Technology,156.792
+2017-06-12,West,Technology,431.976
+2017-06-12,West,Office Supplies,35.89
+2017-06-12,West,Office Supplies,47.208
+2017-06-12,West,Office Supplies,248.08
+2017-06-12,West,Office Supplies,189.7
+2017-06-12,West,Office Supplies,59.808
+2017-04-11,West,Furniture,38.29
+2018-12-11,West,Technology,41.6
+2018-12-11,West,Office Supplies,23.12
+2018-12-11,West,Furniture,113.888
+2018-12-11,West,Furniture,113.568
+2018-12-11,West,Technology,7.92
+2018-12-11,West,Technology,671.984
+2018-04-05,East,Office Supplies,2.313
+2018-06-11,South,Office Supplies,499.584
+2018-06-11,South,Office Supplies,31.104
+2018-06-11,South,Office Supplies,13.272
+2018-06-11,South,Furniture,28.272
+2018-06-11,South,Office Supplies,259.136
+2016-07-05,Central,Furniture,244.006
+2016-07-05,Central,Office Supplies,15.936
+2018-04-12,East,Furniture,188.552
+2018-03-10,East,Office Supplies,22.58
+2016-12-06,East,Office Supplies,20.736
+2016-12-06,East,Furniture,43.296
+2015-12-07,West,Furniture,123.136
+2015-12-07,West,Office Supplies,11.264
+2015-06-12,West,Office Supplies,53.424
+2015-06-12,West,Furniture,275.49
+2017-02-10,East,Office Supplies,61.44
+2018-11-03,Central,Office Supplies,895.92
+2017-09-09,West,Office Supplies,55.36
+2016-05-07,Central,Office Supplies,19.0
+2017-08-09,East,Office Supplies,207.48
+2017-05-12,South,Furniture,191.82
+2016-08-11,West,Office Supplies,5.04
+2016-08-11,West,Office Supplies,92.94
+2016-08-11,West,Furniture,66.69
+2016-08-11,West,Office Supplies,91.68
+2016-08-11,East,Office Supplies,52.272
+2016-08-11,East,Office Supplies,17.94
+2016-11-06,South,Technology,53.7
+2016-11-06,South,Office Supplies,36.26
+2016-11-06,South,Office Supplies,56.3
+2016-11-06,South,Office Supplies,32.4
+2016-11-06,South,Furniture,29.16
+2018-03-10,West,Furniture,171.288
+2017-05-05,South,Furniture,16.72
+2018-11-09,West,Office Supplies,12.96
+2018-11-09,West,Office Supplies,22.18
+2018-11-09,West,Furniture,2054.272
+2018-06-11,Central,Office Supplies,13.9
+2018-06-11,Central,Office Supplies,26.38
+2018-02-04,South,Furniture,411.8
+2018-02-04,South,Technology,360.0
+2018-06-10,West,Furniture,41.96
+2018-06-10,West,Office Supplies,227.84
+2018-06-10,West,Office Supplies,37.94
+2017-09-04,Central,Technology,517.9
+2017-09-04,Central,Office Supplies,5.28
+2017-07-11,East,Technology,119.976
+2018-03-03,Central,Office Supplies,26.88
+2017-03-01,West,Office Supplies,114.46
+2016-03-10,West,Furniture,120.666
+2018-04-09,West,Office Supplies,12.96
+2018-04-09,West,Technology,43.176
+2018-09-02,Central,Office Supplies,252.784
+2018-09-02,Central,Technology,127.984
+2018-09-02,Central,Furniture,3.984
+2018-09-02,Central,Office Supplies,12.992
+2017-03-03,East,Office Supplies,447.86
+2017-03-03,East,Technology,479.95
+2017-03-03,East,Office Supplies,166.44
+2017-08-12,East,Office Supplies,12.957
+2018-10-07,Central,Office Supplies,298.464
+2016-11-06,South,Furniture,1123.92
+2016-11-06,South,Technology,249.584
+2016-11-06,South,Furniture,48.672
+2016-11-06,South,Office Supplies,60.768
+2016-11-06,South,Office Supplies,78.6
+2016-11-06,South,Office Supplies,3.768
+2016-11-06,South,Office Supplies,1036.624
+2016-11-06,South,Office Supplies,563.808
+2018-08-09,East,Technology,258.528
+2018-02-10,East,Office Supplies,49.12
+2018-12-11,Central,Office Supplies,30.56
+2018-12-11,Central,Office Supplies,77.952
+2018-12-11,Central,Technology,67.992
+2018-12-11,Central,Office Supplies,12.224
+2018-12-11,Central,Technology,44.784
+2018-12-11,Central,Furniture,22.848
+2015-12-12,Central,Office Supplies,210.392
+2017-05-09,Central,Furniture,347.802
+2018-11-02,West,Furniture,963.136
+2018-11-02,West,Technology,88.776
+2017-07-06,East,Office Supplies,32.4
+2015-03-08,West,Office Supplies,93.024
+2015-12-09,Central,Office Supplies,5.18
+2018-11-11,Central,Office Supplies,181.86
+2018-10-09,East,Office Supplies,18.76
+2018-05-12,East,Furniture,20.94
+2018-05-12,East,Furniture,58.68
+2018-05-12,East,Office Supplies,254.9
+2018-09-11,East,Office Supplies,9.64
+2018-09-11,East,Technology,826.62
+2018-09-11,East,Office Supplies,1633.14
+2018-09-11,East,Office Supplies,544.38
+2015-07-11,Central,Office Supplies,26.046
+2015-07-11,Central,Office Supplies,74.352
+2018-12-03,East,Technology,69.93
+2018-02-10,East,Technology,65.99
+2018-04-06,Central,Office Supplies,6.37
+2015-01-09,Central,Office Supplies,3.648
+2015-01-09,Central,Office Supplies,31.104
+2017-08-08,South,Office Supplies,23.34
+2016-10-07,West,Office Supplies,3.366
+2015-01-12,South,Technology,95.968
+2015-10-11,West,Technology,601.536
+2015-10-11,West,Technology,10.99
+2015-10-11,West,Furniture,39.88
+2015-10-11,West,Office Supplies,62.24
+2015-10-11,West,Furniture,53.2
+2015-10-11,West,Office Supplies,39.84
+2017-09-01,West,Technology,349.95
+2017-09-01,West,Technology,377.928
+2018-08-07,West,Office Supplies,75.18
+2018-10-11,East,Office Supplies,931.176
+2018-10-11,East,Technology,430.88
+2016-02-10,East,Office Supplies,94.85
+2016-02-10,East,Office Supplies,51.12
+2016-02-10,East,Technology,90.0
+2015-02-10,West,Office Supplies,9.408
+2015-02-10,West,Office Supplies,4.672
+2015-02-10,West,Technology,318.4
+2015-02-10,West,Office Supplies,12.768
+2015-02-10,West,Office Supplies,15.36
+2015-02-10,West,Technology,230.376
+2015-02-10,West,Technology,7.16
+2015-11-08,East,Office Supplies,375.34
+2018-01-09,East,Furniture,114.9
+2017-02-05,East,Office Supplies,44.94
+2017-02-05,East,Office Supplies,45.576
+2017-01-02,South,Office Supplies,56.45
+2018-01-12,Central,Technology,219.8
+2018-01-12,Central,Furniture,317.058
+2018-10-12,West,Technology,49.08
+2018-10-12,West,Office Supplies,324.9
+2018-10-12,West,Office Supplies,18.24
+2017-08-07,West,Technology,107.984
+2017-08-07,West,Office Supplies,19.296
+2016-09-08,South,Office Supplies,4.608
+2017-09-12,South,Furniture,79.974
+2017-09-12,South,Office Supplies,2.946
+2017-04-03,South,Office Supplies,10.08
+2015-11-10,East,Office Supplies,281.904
+2015-11-10,East,Office Supplies,201.432
+2016-09-02,West,Furniture,203.92
+2018-08-05,West,Technology,3359.952
+2018-02-11,Central,Office Supplies,18.24
+2018-02-11,Central,Office Supplies,27.78
+2015-05-04,South,Office Supplies,22.96
+2015-05-04,South,Technology,28.99
+2015-05-04,South,Office Supplies,12.96
+2015-05-04,South,Office Supplies,22.96
+2015-05-04,South,Office Supplies,4164.05
+2015-12-09,East,Office Supplies,63.924
+2018-01-10,East,Technology,1704.89
+2016-05-11,East,Office Supplies,25.344
+2018-10-11,Central,Furniture,341.96
+2016-11-09,West,Office Supplies,181.35
+2016-11-09,West,Office Supplies,8.64
+2015-11-11,Central,Office Supplies,896.99
+2015-11-11,Central,Office Supplies,1.234
+2015-11-11,Central,Office Supplies,67.56
+2015-11-11,Central,Office Supplies,21.72
+2015-11-11,Central,Office Supplies,262.336
+2015-11-11,Central,Technology,148.48
+2015-11-11,Central,Technology,241.176
+2018-05-11,Central,Office Supplies,16.03
+2018-07-09,Central,Office Supplies,73.008
+2017-06-05,Central,Office Supplies,3.208
+2017-06-05,Central,Technology,26.176
+2016-04-06,East,Office Supplies,30.44
+2016-04-06,East,Furniture,35.28
+2015-09-07,Central,Office Supplies,10.368
+2015-09-07,Central,Office Supplies,14.352
+2016-04-12,East,Furniture,28.44
+2016-04-12,East,Furniture,364.41
+2016-04-12,East,Technology,39.96
+2016-04-12,East,Furniture,361.764
+2017-01-11,Central,Office Supplies,111.672
+2016-04-12,East,Office Supplies,17.94
+2016-04-12,East,Furniture,384.174
+2016-04-12,East,Technology,1799.75
+2018-07-10,South,Office Supplies,580.672
+2018-07-10,South,Office Supplies,18.936
+2018-07-10,South,Technology,222.384
+2018-07-10,South,Office Supplies,50.454
+2018-07-10,South,Furniture,154.764
+2015-09-08,West,Technology,1091.168
+2015-09-08,West,Technology,219.168
+2018-10-06,East,Office Supplies,40.032
+2018-01-07,Central,Office Supplies,443.92
+2018-01-07,Central,Office Supplies,169.99
+2018-01-07,Central,Office Supplies,25.92
+2016-04-05,Central,Furniture,22.288
+2017-02-09,Central,Office Supplies,1.81
+2017-02-09,Central,Office Supplies,8.26
+2016-06-09,East,Furniture,271.764
+2018-03-07,East,Office Supplies,32.896
+2018-03-07,East,Furniture,215.148
+2018-03-07,East,Office Supplies,30.96
+2018-08-12,West,Office Supplies,29.79
+2018-08-12,West,Furniture,128.9
+2018-08-12,West,Office Supplies,60.12
+2018-05-12,West,Office Supplies,24.816
+2018-05-12,West,Office Supplies,14.976
+2015-11-03,East,Office Supplies,108.92
+2016-12-06,East,Office Supplies,29.9
+2017-06-08,East,Office Supplies,70.88
+2018-11-06,South,Office Supplies,3.76
+2017-07-10,West,Office Supplies,27.264
+2015-08-09,West,Office Supplies,56.65
+2015-08-09,West,Office Supplies,14.97
+2015-08-09,West,Office Supplies,4.02
+2016-01-03,South,Office Supplies,58.72
+2016-09-07,South,Office Supplies,5.16
+2018-05-11,Central,Technology,492.768
+2018-03-12,South,Technology,47.992
+2016-10-09,East,Office Supplies,61.96
+2016-10-09,East,Furniture,361.96
+2016-10-09,East,Office Supplies,278.82
+2016-06-04,South,Office Supplies,47.952
+2017-01-12,West,Furniture,16.74
+2018-12-11,East,Office Supplies,10.848
+2018-12-11,East,Technology,18.544
+2018-03-03,Central,Furniture,180.98
+2018-03-03,Central,Technology,99.98
+2017-08-12,West,Office Supplies,8.56
+2017-08-12,West,Office Supplies,45.36
+2017-08-12,West,Furniture,1421.664
+2015-07-04,South,Furniture,8.96
+2018-05-09,South,Office Supplies,147.184
+2016-02-07,Central,Furniture,408.422
+2016-02-07,Central,Furniture,382.116
+2016-02-07,Central,Office Supplies,68.6
+2016-02-07,Central,Office Supplies,435.504
+2016-02-07,Central,Office Supplies,11.168
+2017-08-08,West,Furniture,513.024
+2017-08-08,West,Office Supplies,487.92
+2017-08-08,West,Office Supplies,15.24
+2018-10-04,Central,Office Supplies,10.368
+2018-10-04,Central,Technology,95.736
+2018-04-09,Central,Furniture,825.174
+2018-04-09,Central,Office Supplies,17.76
+2018-04-09,Central,Office Supplies,6.912
+2017-09-08,South,Office Supplies,30.816
+2017-09-08,South,Technology,44.784
+2017-09-08,South,Office Supplies,569.536
+2016-10-04,West,Office Supplies,12.832
+2017-05-09,West,Technology,116.0
+2018-10-12,South,Technology,599.97
+2018-10-12,South,Technology,38.97
+2018-10-12,South,Office Supplies,45.84
+2015-09-05,South,Office Supplies,83.25
+2015-09-05,South,Office Supplies,9.45
+2015-09-05,South,Office Supplies,20.65
+2015-09-05,South,Office Supplies,45.36
+2018-01-12,West,Office Supplies,45.36
+2018-01-12,West,Office Supplies,10.128
+2018-07-11,West,Office Supplies,21.792
+2018-07-11,West,Technology,439.8
+2018-04-09,East,Office Supplies,8.256
+2018-04-09,East,Office Supplies,25.56
+2018-04-09,East,Office Supplies,4.368
+2018-04-09,East,Office Supplies,11.52
+2017-03-07,West,Office Supplies,12.96
+2017-03-07,West,Office Supplies,3.96
+2018-07-09,Central,Office Supplies,1577.94
+2017-09-09,Central,Furniture,15.008
+2018-03-07,West,Technology,59.98
+2018-03-07,West,Technology,2395.2
+2018-03-07,West,Technology,1687.8
+2018-03-07,West,Technology,7.992
+2018-07-08,East,Office Supplies,11.68
+2018-07-08,East,Office Supplies,104.8
+2017-07-06,West,Office Supplies,4.784
+2017-07-06,West,Office Supplies,4.73
+2018-01-10,Central,Office Supplies,104.85
+2016-10-12,Central,Office Supplies,3.9
+2016-10-12,Central,Furniture,801.96
+2016-10-12,Central,Furniture,191.96
+2016-10-12,Central,Office Supplies,2.61
+2018-03-09,West,Office Supplies,5.96
+2017-05-12,East,Office Supplies,465.18
+2017-11-09,East,Office Supplies,22.428
+2017-11-09,East,Office Supplies,37.52
+2018-09-12,East,Office Supplies,2.624
+2015-09-09,East,Office Supplies,15.552
+2015-09-09,East,Technology,64.704
+2015-09-09,East,Furniture,17.472
+2015-09-09,East,Technology,135.516
+2017-12-03,East,Office Supplies,29.34
+2016-03-12,East,Office Supplies,16.448
+2016-03-12,East,Technology,36.784
+2017-05-09,East,Office Supplies,9.555
+2018-04-09,West,Office Supplies,487.984
+2018-04-09,West,Technology,5.56
+2018-04-09,West,Office Supplies,217.85
+2015-09-08,West,Office Supplies,2060.744
+2018-03-05,West,Office Supplies,69.52
+2018-03-05,West,Office Supplies,763.44
+2017-10-11,East,Office Supplies,9.216
+2017-10-11,East,Technology,41.958
+2017-10-11,East,Office Supplies,89.568
+2017-10-11,East,Office Supplies,22.248
+2017-10-11,East,Office Supplies,334.88
+2017-10-11,East,Furniture,148.288
+2017-10-11,East,Office Supplies,4.624
+2017-10-11,East,Technology,178.92
+2017-10-11,East,Office Supplies,69.888
+2018-09-12,Central,Technology,104.88
+2018-09-12,Central,Office Supplies,34.7
+2018-09-12,Central,Office Supplies,33.72
+2018-09-12,Central,Office Supplies,14.94
+2018-08-09,East,Technology,9.096
+2016-12-03,South,Office Supplies,8.688
+2016-12-03,South,Furniture,30.88
+2016-12-03,South,Furniture,6.408
+2018-03-07,East,Technology,258.9
+2018-03-07,East,Office Supplies,24.56
+2015-08-12,West,Office Supplies,27.888
+2015-08-12,West,Office Supplies,6.456
+2015-08-12,West,Technology,52.68
+2015-08-12,West,Office Supplies,13.88
+2015-08-12,West,Technology,103.92
+2015-08-12,West,Office Supplies,11.52
+2015-08-12,West,Office Supplies,10.368
+2015-08-12,West,Office Supplies,39.072
+2017-08-04,East,Office Supplies,8.872
+2017-08-04,East,Office Supplies,121.104
+2018-06-11,East,Furniture,127.372
+2018-06-11,East,Office Supplies,47.952
+2016-05-12,West,Furniture,44.46
+2016-09-07,East,Office Supplies,15.8
+2016-09-07,East,Technology,464.97
+2016-09-07,East,Furniture,181.96
+2016-09-07,East,Office Supplies,12.39
+2016-09-07,East,Office Supplies,84.09
+2016-09-07,East,Office Supplies,79.36
+2016-09-07,East,Office Supplies,153.36
+2016-09-07,East,Office Supplies,43.68
+2016-09-07,East,Office Supplies,98.21
+2018-02-06,West,Office Supplies,25.344
+2018-02-06,West,Office Supplies,43.92
+2017-09-01,East,Furniture,15.168
+2015-08-12,West,Office Supplies,45.68
+2015-08-12,West,Furniture,603.92
+2018-03-04,Central,Office Supplies,7.056
+2017-05-06,East,Office Supplies,360.38
+2017-05-06,East,Office Supplies,11.16
+2017-05-06,East,Office Supplies,14.94
+2018-06-03,East,Office Supplies,26.38
+2018-06-03,East,Furniture,71.97
+2017-09-12,Central,Technology,10.9
+2017-09-12,Central,Technology,59.98
+2017-09-12,Central,Office Supplies,61.929
+2017-03-03,Central,Office Supplies,42.784
+2017-03-03,Central,Furniture,563.43
+2018-12-05,East,Office Supplies,87.6
+2016-08-12,Central,Technology,119.96
+2017-12-05,East,Office Supplies,82.368
+2015-06-08,South,Technology,62.91
+2015-11-04,South,Office Supplies,6.912
+2015-11-04,South,Technology,383.976
+2015-11-04,South,Office Supplies,10.368
+2015-11-04,South,Technology,335.944
+2016-03-05,West,Furniture,665.88
+2016-09-07,East,Technology,269.982
+2017-04-09,Central,Office Supplies,3.912
+2017-04-09,Central,Office Supplies,62.376
+2015-05-07,West,Office Supplies,180.96
+2018-04-11,South,Furniture,523.764
+2018-04-11,South,Technology,1359.96
+2016-12-11,South,Office Supplies,11.76
+2016-12-11,South,Office Supplies,5.238
+2016-12-11,South,Office Supplies,4.662
+2016-12-11,South,Furniture,523.92
+2016-12-11,South,Technology,100.792
+2016-12-11,South,Furniture,146.136
+2018-05-03,Central,Office Supplies,25.06
+2016-05-11,Central,Office Supplies,19.824
+2017-08-07,South,Technology,823.96
+2017-08-07,South,Office Supplies,15.984
+2018-09-10,East,Office Supplies,12.816
+2018-09-10,East,Furniture,314.352
+2018-09-10,East,Office Supplies,18.98
+2018-09-10,East,Office Supplies,18.24
+2015-07-10,Central,Office Supplies,107.44
+2018-07-05,Central,Furniture,1458.65
+2018-07-05,Central,Furniture,26.64
+2018-07-05,Central,Furniture,476.8
+2018-07-05,Central,Office Supplies,87.444
+2015-08-04,West,Office Supplies,2.368
+2015-08-04,West,Office Supplies,19.008
+2015-08-06,South,Furniture,170.352
+2016-04-12,Central,Office Supplies,85.96
+2018-06-06,West,Furniture,4.95
+2018-06-06,West,Office Supplies,26.4
+2015-03-05,East,Office Supplies,40.176
+2015-03-05,East,Office Supplies,10.896
+2017-05-09,South,Office Supplies,23.472
+2017-05-09,South,Office Supplies,86.058
+2017-05-09,South,Technology,108.784
+2017-05-09,South,Office Supplies,10.272
+2015-05-04,Central,Office Supplies,49.632
+2015-05-04,Central,Office Supplies,52.096
+2015-05-07,South,Office Supplies,4.368
+2017-03-03,Central,Technology,134.85
+2015-02-06,South,Office Supplies,8.56
+2015-02-06,South,Technology,239.97
+2015-02-06,South,Office Supplies,356.94
+2017-10-11,Central,Technology,279.944
+2018-01-05,South,Technology,48.9
+2018-07-12,Central,Office Supplies,3.552
+2018-07-12,Central,Office Supplies,15.552
+2018-07-12,East,Technology,127.984
+2016-03-01,Central,Office Supplies,10.368
+2016-02-10,West,Office Supplies,270.34
+2016-05-04,East,Office Supplies,98.112
+2016-05-04,East,Office Supplies,563.808
+2016-05-04,East,Office Supplies,10.428
+2016-05-04,East,Furniture,547.136
+2016-05-04,East,Technology,14.85
+2016-05-04,East,Technology,41.988
+2016-05-04,East,Furniture,7.584
+2016-05-04,East,Furniture,352.45
+2018-05-06,Central,Technology,470.376
+2016-01-12,South,Office Supplies,61.68
+2016-01-12,South,Office Supplies,63.96
+2018-02-09,West,Office Supplies,9.4
+2018-02-09,West,Office Supplies,74.0
+2018-02-09,West,Technology,201.584
+2017-10-12,Central,Furniture,1424.9
+2017-01-03,West,Technology,159.984
+2015-04-04,Central,Furniture,5.47
+2015-04-04,Central,Office Supplies,79.36
+2015-12-11,South,Office Supplies,7.872
+2017-01-04,East,Office Supplies,88.04
+2016-01-06,Central,Office Supplies,5.728
+2016-01-06,Central,Office Supplies,42.24
+2018-02-10,West,Office Supplies,8.94
+2018-02-10,West,Technology,84.784
+2017-07-07,West,Furniture,287.968
+2017-07-07,West,Technology,2799.96
+2017-07-07,West,Office Supplies,48.94
+2018-08-04,East,Office Supplies,2591.56
+2018-08-04,East,Office Supplies,41.95
+2015-03-11,East,Office Supplies,286.344
+2016-01-05,South,Furniture,63.552
+2016-01-05,South,Office Supplies,41.376
+2016-01-05,South,Office Supplies,172.704
+2016-08-03,Central,Furniture,512.94
+2016-08-03,Central,Furniture,860.93
+2016-08-03,Central,Technology,769.95
+2016-08-03,Central,Office Supplies,14.98
+2016-08-03,Central,Furniture,373.08
+2015-11-10,West,Furniture,63.47
+2015-11-10,West,Technology,345.0
+2017-03-03,Central,Furniture,637.896
+2017-03-03,Central,Technology,287.91
+2017-03-03,Central,Office Supplies,36.6
+2016-10-12,South,Office Supplies,1.78
+2016-10-12,South,Office Supplies,25.92
+2016-10-12,South,Technology,101.94
+2018-01-01,West,Furniture,474.43
+2018-11-08,Central,Office Supplies,29.664
+2018-11-08,Central,Office Supplies,9.184
+2018-11-08,Central,Technology,153.584
+2018-11-08,Central,Office Supplies,12.864
+2017-12-12,East,Office Supplies,18.693
+2017-12-12,East,Technology,383.952
+2016-02-04,Central,Office Supplies,9.156
+2017-01-11,Central,Technology,68.112
+2017-10-03,East,Technology,39.992
+2015-01-11,South,Office Supplies,7.52
+2015-01-11,South,Office Supplies,10.272
+2015-01-11,South,Office Supplies,47.808
+2015-01-11,South,Technology,978.84
+2016-06-12,Central,Technology,999.98
+2018-07-09,West,Office Supplies,7.857
+2017-04-08,West,Technology,302.384
+2017-04-08,West,Office Supplies,20.952
+2017-04-08,West,Office Supplies,11.784
+2017-01-04,East,Office Supplies,20.7
+2017-01-04,East,Office Supplies,10.95
+2017-01-04,East,Office Supplies,14.352
+2018-07-08,West,Technology,159.96
+2018-07-08,West,Office Supplies,13.76
+2016-07-09,East,Office Supplies,13.96
+2016-07-09,East,Furniture,27.414
+2016-02-05,Central,Office Supplies,8.856
+2016-02-05,Central,Technology,158.376
+2018-04-09,East,Technology,19.04
+2018-11-05,West,Office Supplies,37.44
+2018-11-05,West,Office Supplies,37.59
+2018-11-05,West,Office Supplies,26.032
+2015-11-05,East,Office Supplies,35.91
+2018-06-05,South,Office Supplies,54.66
+2016-02-07,South,Office Supplies,11.952
+2016-02-07,South,Office Supplies,15.552
+2015-08-09,South,Office Supplies,45.0
+2015-08-09,South,Technology,209.97
+2018-02-10,West,Office Supplies,112.12
+2018-02-10,West,Office Supplies,1575.14
+2018-01-12,East,Office Supplies,37.392
+2018-01-12,East,Furniture,79.12
+2018-07-09,East,Office Supplies,29.24
+2018-07-09,East,Office Supplies,15.552
+2018-07-09,East,Office Supplies,4.896
+2016-05-12,East,Technology,47.984
+2016-05-12,East,Office Supplies,26.064
+2015-01-11,Central,Office Supplies,15.696
+2016-08-03,East,Office Supplies,19.44
+2015-11-10,West,Office Supplies,31.92
+2015-11-10,West,Furniture,433.568
+2017-01-07,South,Office Supplies,14.2
+2017-01-07,South,Office Supplies,12.96
+2017-01-07,South,Office Supplies,58.34
+2015-07-04,South,Technology,629.95
+2015-07-04,South,Office Supplies,122.97
+2018-06-03,West,Office Supplies,14.976
+2018-07-10,Central,Office Supplies,4.24
+2018-06-10,East,Technology,319.96
+2018-06-10,East,Office Supplies,17.04
+2018-06-10,East,Office Supplies,344.91
+2017-05-12,East,Furniture,81.94
+2016-08-07,Central,Office Supplies,21.12
+2017-08-04,West,Furniture,24.7
+2017-03-12,East,Office Supplies,394.816
+2017-03-12,East,Office Supplies,18.192
+2016-10-12,East,Office Supplies,7.31
+2016-10-12,East,Technology,799.984
+2016-10-12,East,Office Supplies,41.28
+2016-10-12,East,Office Supplies,184.66
+2018-09-12,Central,Office Supplies,15.984
+2015-05-05,South,Office Supplies,9.42
+2015-05-05,South,Office Supplies,6.56
+2015-05-05,South,Office Supplies,24.56
+2017-04-03,Central,Office Supplies,128.4
+2018-01-04,West,Furniture,482.664
+2018-01-04,West,Technology,4799.984
+2018-11-06,West,Office Supplies,37.94
+2018-11-06,West,Office Supplies,18.288
+2018-11-06,West,Technology,385.8
+2018-11-06,West,Office Supplies,102.96
+2018-11-06,West,Furniture,174.42
+2018-11-11,Central,Office Supplies,45.92
+2016-05-01,West,Furniture,61.584
+2018-05-07,Central,Furniture,332.028
+2018-05-07,Central,Office Supplies,11.394
+2018-05-07,Central,Office Supplies,15.552
+2018-05-07,Central,Office Supplies,31.104
+2018-05-07,Central,Office Supplies,6.316
+2017-04-04,South,Technology,149.97
+2017-04-04,South,Office Supplies,27.81
+2017-01-12,East,Office Supplies,88.08
+2017-01-12,East,Furniture,751.92
+2016-04-09,West,Office Supplies,9.762
+2018-07-08,Central,Technology,63.96
+2018-03-11,East,Office Supplies,11.673
+2017-05-11,Central,Furniture,863.128
+2017-05-11,Central,Office Supplies,3.564
+2017-05-11,Central,Furniture,956.6648
+2017-05-11,Central,Office Supplies,12.588
+2017-05-11,Central,Technology,171.96
+2016-09-07,Central,Office Supplies,48.632
+2018-09-12,West,Office Supplies,11.16
+2018-09-12,West,Furniture,896.328
+2018-09-12,West,Office Supplies,189.0
+2018-10-03,East,Technology,53.982
+2018-03-07,West,Furniture,129.39
+2018-04-09,West,Office Supplies,54.32
+2017-04-10,Central,Office Supplies,59.752
+2015-04-11,West,Technology,666.344
+2015-04-11,West,Furniture,573.728
+2015-04-11,West,Office Supplies,21.936
+2015-04-11,West,Office Supplies,19.44
+2015-04-11,West,Technology,447.968
+2015-08-09,East,Office Supplies,16.78
+2018-07-12,South,Furniture,82.38
+2018-01-04,East,Office Supplies,42.93
+2018-03-10,South,Office Supplies,15.552
+2018-03-10,South,Office Supplies,17.92
+2018-01-09,West,Technology,19.99
+2018-01-09,West,Office Supplies,22.92
+2018-11-04,East,Office Supplies,16.768
+2018-11-04,East,Technology,27.12
+2018-10-12,West,Technology,95.84
+2018-10-12,West,Office Supplies,12.96
+2016-04-12,South,Office Supplies,1598.058
+2016-04-12,South,Office Supplies,36.96
+2018-11-12,Central,Office Supplies,10.368
+2018-11-12,Central,Furniture,77.72
+2018-11-12,Central,Furniture,520.464
+2018-11-09,Central,Office Supplies,10.528
+2018-11-09,Central,Office Supplies,20.544
+2017-05-11,Central,Office Supplies,104.9
+2017-05-11,Central,Office Supplies,39.68
+2017-05-11,Central,Office Supplies,51.75
+2017-08-09,Central,Office Supplies,70.368
+2017-08-09,Central,Technology,59.96
+2015-07-07,East,Furniture,172.186
+2015-07-07,East,Furniture,69.008
+2015-02-09,East,Office Supplies,21.24
+2016-05-07,East,Technology,34.8
+2016-05-07,East,Office Supplies,38.976
+2015-06-05,West,Office Supplies,5.78
+2015-06-05,West,Office Supplies,107.94
+2018-09-04,Central,Office Supplies,478.24
+2015-04-03,South,Office Supplies,15.552
+2017-03-11,South,Office Supplies,20.0
+2017-03-11,South,Office Supplies,7.98
+2017-03-11,South,Furniture,24.1
+2017-03-11,South,Office Supplies,8.75
+2017-03-11,South,Furniture,842.94
+2017-03-05,Central,Office Supplies,2.182
+2017-03-05,Central,Office Supplies,27.384
+2017-03-05,Central,Office Supplies,26.406
+2017-04-07,West,Furniture,25.4
+2017-04-07,West,Office Supplies,43.96
+2017-04-07,West,Furniture,1279.165
+2017-04-07,West,Office Supplies,27.92
+2016-03-09,West,Furniture,129.568
+2016-03-09,West,Office Supplies,6.368
+2018-07-08,West,Office Supplies,244.55
+2016-07-08,West,Office Supplies,3.304
+2018-08-05,East,Furniture,128.058
+2017-03-11,West,Office Supplies,15.26
+2017-03-11,West,Office Supplies,43.32
+2017-03-11,West,Office Supplies,43.584
+2017-03-11,West,Office Supplies,116.28
+2017-03-11,West,Office Supplies,9.296
+2017-03-11,West,Office Supplies,19.44
+2017-03-11,West,Office Supplies,314.55
+2016-05-09,Central,Office Supplies,16.27
+2016-05-09,Central,Office Supplies,69.12
+2016-05-09,Central,Office Supplies,4.47
+2015-01-12,East,Technology,659.988
+2015-01-12,East,Furniture,8.128
+2015-01-12,East,Office Supplies,36.288
+2015-01-12,East,Furniture,909.72
+2018-02-12,East,Office Supplies,631.176
+2017-10-04,West,Office Supplies,12.96
+2017-10-04,West,Office Supplies,23.2
+2017-10-11,Central,Furniture,37.3
+2017-10-11,Central,Office Supplies,81.96
+2017-02-10,West,Office Supplies,54.792
+2017-06-09,Central,Office Supplies,10.784
+2018-10-06,South,Office Supplies,1347.52
+2015-02-11,East,Office Supplies,34.86
+2015-02-11,East,Furniture,89.34
+2018-08-09,East,Technology,116.832
+2015-10-10,West,Furniture,122.352
+2015-10-10,West,Office Supplies,15.28
+2018-08-07,West,Furniture,15.84
+2018-08-07,West,Office Supplies,86.376
+2018-08-07,West,Office Supplies,18.24
+2018-08-07,West,Office Supplies,13.12
+2016-12-07,Central,Furniture,383.607
+2016-12-07,Central,Technology,148.48
+2016-12-07,Central,Technology,537.544
+2016-12-07,Central,Office Supplies,1.928
+2016-12-07,Central,Office Supplies,6.912
+2016-12-07,Central,Furniture,7.76
+2016-12-07,Central,Technology,659.168
+2015-05-05,Central,Furniture,127.869
+2016-04-12,West,Office Supplies,271.44
+2016-04-12,West,Technology,110.352
+2016-04-12,West,Furniture,36.4
+2015-09-12,West,Office Supplies,100.704
+2018-03-12,South,Office Supplies,45.216
+2018-03-12,South,Office Supplies,28.782
+2018-03-12,South,Office Supplies,24.448
+2016-08-11,Central,Office Supplies,10.476
+2017-12-12,Central,Technology,657.93
+2017-12-12,Central,Furniture,33.48
+2017-12-12,Central,Office Supplies,13.9
+2017-12-12,Central,Office Supplies,26.86
+2015-11-04,West,Office Supplies,9.584
+2016-09-06,South,Office Supplies,113.1
+2017-10-06,East,Office Supplies,23.616
+2018-02-11,West,Office Supplies,76.58
+2018-02-11,West,Office Supplies,8.8
+2018-02-11,West,Office Supplies,590.352
+2018-02-11,West,Office Supplies,5.58
+2018-02-11,West,Furniture,25.02
+2018-02-11,West,Office Supplies,452.55
+2017-05-12,East,Office Supplies,33.92
+2018-09-11,West,Furniture,47.12
+2017-05-09,Central,Office Supplies,62.79
+2017-05-09,Central,Office Supplies,28.44
+2016-04-09,Central,Technology,134.376
+2016-05-10,East,Office Supplies,77.55
+2018-09-09,South,Office Supplies,8.832
+2018-09-09,South,Office Supplies,177.536
+2018-09-09,South,Office Supplies,258.48
+2018-09-09,South,Furniture,14.136
+2018-03-08,West,Office Supplies,51.75
+2018-03-08,West,Furniture,123.96
+2018-12-03,West,Office Supplies,242.94
+2017-11-09,South,Technology,1599.92
+2017-11-09,South,Office Supplies,11.09
+2016-02-08,West,Office Supplies,6.368
+2016-02-08,West,Technology,558.4
+2017-12-08,East,Furniture,145.764
+2018-08-04,West,Office Supplies,244.55
+2018-08-04,West,Office Supplies,195.76
+2015-05-05,Central,Office Supplies,45.248
+2016-03-05,East,Office Supplies,59.904
+2016-03-05,East,Office Supplies,23.696
+2016-03-05,East,Office Supplies,7.968
+2016-03-05,East,Office Supplies,18.2
+2016-03-05,East,Technology,27.552
+2016-03-05,East,Furniture,844.116
+2016-03-05,East,Office Supplies,76.752
+2017-10-01,West,Furniture,79.92
+2017-10-01,West,Technology,69.98
+2018-06-05,Central,Office Supplies,11.06
+2018-06-05,Central,Furniture,623.4648
+2018-06-05,Central,Office Supplies,772.68
+2017-01-12,South,Technology,863.928
+2018-11-05,Central,Office Supplies,5.248
+2018-11-05,Central,Office Supplies,74.416
+2018-11-05,Central,Office Supplies,6.848
+2018-11-05,Central,Furniture,7.996
+2016-12-05,West,Technology,201.584
+2018-03-12,West,Furniture,521.96
+2016-12-12,East,Office Supplies,8.22
+2016-10-10,West,Office Supplies,45.36
+2015-07-06,Central,Furniture,268.935
+2018-01-09,West,Office Supplies,7.58
+2017-11-11,South,Office Supplies,9.888
+2017-11-11,South,Office Supplies,671.544
+2015-07-11,West,Office Supplies,123.144
+2017-07-04,East,Furniture,658.746
+2018-12-11,West,Office Supplies,9.96
+2018-12-11,West,Office Supplies,9.21
+2018-12-11,West,Office Supplies,27.93
+2018-05-03,Central,Office Supplies,7.9
+2018-05-03,Central,Office Supplies,221.16
+2018-05-03,Central,Office Supplies,127.96
+2018-05-03,Central,Office Supplies,18.69
+2017-03-03,West,Office Supplies,25.35
+2017-03-03,West,Furniture,35.28
+2017-07-10,West,Technology,837.6
+2017-09-12,South,Technology,40.68
+2016-12-12,Central,Technology,22.368
+2018-03-02,South,Office Supplies,3.882
+2018-03-02,South,Office Supplies,115.296
+2015-03-11,East,Technology,783.96
+2015-03-11,East,Office Supplies,48.896
+2015-03-11,East,Office Supplies,7.856
+2016-09-03,Central,Technology,113.52
+2016-09-03,Central,Technology,359.88
+2018-02-06,South,Office Supplies,25.344
+2018-07-11,East,Office Supplies,100.94
+2015-08-07,East,Furniture,63.882
+2015-07-11,Central,Furniture,683.144
+2015-07-11,Central,Office Supplies,1.476
+2015-07-11,Central,Office Supplies,40.712
+2016-11-12,West,Office Supplies,13.12
+2016-11-12,West,Furniture,69.576
+2016-11-12,West,Office Supplies,4.224
+2016-11-12,West,Technology,58.08
+2016-11-12,West,Furniture,52.416
+2016-11-12,West,Furniture,54.92
+2016-11-12,West,Furniture,364.95
+2016-11-12,West,Office Supplies,85.056
+2016-11-12,West,Office Supplies,27.696
+2017-08-05,West,Office Supplies,17.94
+2018-08-06,East,Office Supplies,10.36
+2016-07-04,Central,Office Supplies,463.248
+2016-07-04,Central,Technology,383.952
+2017-10-07,West,Office Supplies,44.856
+2018-12-11,West,Office Supplies,14.016
+2015-01-11,South,Office Supplies,69.52
+2015-01-11,South,Office Supplies,5.64
+2015-07-11,Central,Office Supplies,245.88
+2015-07-11,Central,Office Supplies,36.63
+2015-07-11,Central,Office Supplies,22.58
+2015-07-11,Central,Office Supplies,12.39
+2018-05-10,West,Office Supplies,39.92
+2018-05-10,West,Office Supplies,61.96
+2018-05-10,West,Office Supplies,19.936
+2018-01-06,East,Office Supplies,3.798
+2018-01-06,East,Office Supplies,27.744
+2018-01-06,East,Technology,158.376
+2017-07-11,East,Office Supplies,14.96
+2015-04-04,West,Office Supplies,7.184
+2015-08-09,West,Office Supplies,5.88
+2015-08-09,West,Furniture,975.92
+2015-08-09,West,Office Supplies,303.84
+2015-08-09,West,Office Supplies,485.88
+2015-12-12,West,Furniture,12.54
+2015-12-12,West,Office Supplies,8.94
+2015-12-12,West,Furniture,9.24
+2015-11-04,Central,Technology,758.352
+2017-10-11,East,Office Supplies,20.368
+2017-10-11,East,Office Supplies,49.848
+2015-02-12,East,Technology,119.8
+2015-03-10,South,Office Supplies,61.568
+2015-03-10,South,Office Supplies,6.192
+2018-02-11,South,Office Supplies,5.32
+2018-02-11,South,Furniture,975.92
+2018-02-11,South,Technology,2249.91
+2018-02-11,South,Office Supplies,59.92
+2018-08-03,West,Office Supplies,171.2
+2018-08-03,West,Office Supplies,3.36
+2018-07-03,East,Office Supplies,25.92
+2018-07-03,East,Office Supplies,91.59
+2015-01-12,Central,Furniture,674.058
+2018-09-10,Central,Office Supplies,67.144
+2018-09-10,Central,Furniture,254.058
+2017-02-01,East,Furniture,173.94
+2017-02-01,East,Technology,231.98
+2018-10-09,East,Office Supplies,14.88
+2018-01-12,East,Office Supplies,19.44
+2018-01-12,East,Furniture,897.15
+2015-02-09,East,Office Supplies,57.75
+2015-02-09,East,Office Supplies,14.94
+2018-06-01,South,Office Supplies,33.74
+2016-06-02,East,Furniture,1268.82
+2016-06-02,East,Furniture,283.92
+2016-06-02,East,Office Supplies,5.68
+2017-05-09,West,Office Supplies,96.08
+2017-05-09,West,Office Supplies,11.68
+2017-05-09,West,Office Supplies,4.36
+2015-04-10,West,Office Supplies,29.24
+2016-09-06,Central,Office Supplies,12.96
+2018-08-12,West,Office Supplies,69.48
+2015-09-06,West,Office Supplies,18.06
+2015-09-06,West,Office Supplies,79.14
+2015-09-06,West,Furniture,37.4
+2015-07-03,West,Furniture,48.712
+2015-07-03,West,Office Supplies,17.94
+2015-07-03,West,Office Supplies,242.94
+2016-02-08,East,Technology,128.85
+2016-02-08,East,Office Supplies,8.4
+2016-02-08,East,Technology,199.98
+2016-02-08,East,Furniture,110.98
+2017-06-11,South,Furniture,207.984
+2017-06-11,South,Office Supplies,36.112
+2017-06-11,South,Furniture,35.568
+2017-06-11,South,Office Supplies,88.768
+2017-07-11,West,Office Supplies,12.9
+2016-07-12,East,Office Supplies,21.36
+2016-07-12,East,Office Supplies,6.688
+2016-07-12,East,Technology,773.94
+2017-09-12,Central,Office Supplies,20.568
+2017-09-12,Central,Office Supplies,4.356
+2017-09-12,Central,Technology,19.04
+2017-06-11,West,Office Supplies,84.84
+2016-06-09,South,Office Supplies,7.24
+2015-03-09,East,Office Supplies,14.4
+2018-07-12,Central,Office Supplies,1889.99
+2015-04-11,East,Office Supplies,52.064
+2018-10-03,South,Office Supplies,48.784
+2018-10-03,South,Office Supplies,13.092
+2018-07-05,West,Technology,79.99
+2017-07-10,West,Office Supplies,10.56
+2016-10-11,Central,Office Supplies,714.3
+2016-09-11,East,Technology,2321.9
+2016-09-11,East,Office Supplies,17.94
+2016-07-09,East,Office Supplies,9.522
+2016-07-09,East,Technology,791.964
+2016-07-09,East,Office Supplies,4.923
+2018-11-05,West,Furniture,209.979
+2015-02-09,Central,Technology,239.976
+2016-09-08,Central,Furniture,687.4
+2015-06-04,West,Furniture,653.55
+2015-06-04,West,Technology,33.9
+2016-11-07,East,Furniture,199.836
+2016-11-07,East,Technology,716.0
+2016-11-07,East,Office Supplies,221.06
+2017-10-11,West,Office Supplies,67.71
+2017-10-11,West,Office Supplies,129.92
+2017-10-11,West,Furniture,467.46
+2017-10-11,West,Office Supplies,61.4
+2017-10-11,West,Office Supplies,720.76
+2017-10-11,West,Office Supplies,5.184
+2017-10-11,West,Office Supplies,14.7
+2016-07-11,East,Office Supplies,24.4
+2016-03-01,Central,Technology,398.4
+2016-03-01,Central,Office Supplies,7.056
+2016-03-01,Central,Furniture,1352.3976
+2016-08-09,West,Office Supplies,26.4
+2016-08-09,West,Office Supplies,41.88
+2017-03-04,East,Office Supplies,99.846
+2017-05-12,South,Technology,699.98
+2017-05-12,South,Office Supplies,584.82
+2016-08-05,Central,Office Supplies,43.98
+2016-08-05,Central,Technology,377.97
+2016-08-05,Central,Furniture,123.96
+2015-08-08,Central,Technology,549.99
+2015-08-08,Central,Office Supplies,167.535
+2015-08-08,Central,Office Supplies,38.34
+2015-08-08,Central,Furniture,53.88
+2015-08-08,Central,Technology,299.98
+2016-05-11,West,Office Supplies,62.8
+2018-11-11,Central,Office Supplies,18.24
+2017-08-09,South,Technology,35.168
+2017-08-09,South,Office Supplies,64.704
+2017-06-06,East,Office Supplies,105.52
+2016-05-03,East,Technology,466.158
+2016-05-03,East,Technology,10.312
+2016-05-03,East,Office Supplies,2.556
+2018-04-08,West,Office Supplies,7.968
+2018-04-08,West,Office Supplies,8.784
+2015-06-12,Central,Office Supplies,14.016
+2015-06-12,Central,Furniture,214.95
+2015-06-12,Central,Technology,35.04
+2015-06-12,Central,Furniture,10.776
+2015-06-12,Central,Office Supplies,4.6
+2015-06-12,Central,Office Supplies,35.168
+2016-07-08,West,Office Supplies,19.152
+2018-11-11,East,Office Supplies,35.48
+2015-04-04,South,Office Supplies,232.55
+2015-04-04,South,Technology,99.98
+2015-04-04,South,Office Supplies,19.44
+2015-04-04,South,Office Supplies,12.96
+2016-08-11,West,Technology,119.9
+2017-01-04,East,Furniture,1317.492
+2017-01-04,East,Office Supplies,63.84
+2017-01-04,East,Office Supplies,3.592
+2018-02-02,West,Furniture,86.26
+2018-02-02,West,Office Supplies,139.04
+2018-02-02,West,Office Supplies,46.8
+2018-06-03,West,Office Supplies,67.78
+2016-07-08,Central,Office Supplies,28.4
+2016-07-08,Central,Furniture,212.94
+2016-06-07,West,Furniture,170.352
+2015-10-11,Central,Office Supplies,3.9
+2015-10-11,Central,Office Supplies,12.84
+2015-10-11,Central,Office Supplies,15.84
+2015-10-11,Central,Furniture,563.94
+2015-10-11,Central,Office Supplies,62.94
+2015-10-11,Central,Office Supplies,535.41
+2016-08-03,West,Office Supplies,3.408
+2017-05-11,West,Office Supplies,53.248
+2018-12-09,East,Office Supplies,45.36
+2018-12-09,East,Office Supplies,45.78
+2016-10-10,South,Office Supplies,1801.632
+2018-05-05,West,Office Supplies,23.16
+2015-10-05,West,Office Supplies,158.13
+2015-10-05,West,Technology,43.6
+2017-03-03,Central,Office Supplies,3930.072
+2017-03-03,Central,Office Supplies,2.304
+2017-03-03,Central,Technology,431.976
+2017-03-03,Central,Technology,41.72
+2016-12-09,East,Office Supplies,9.26
+2016-12-09,East,Office Supplies,105.98
+2016-12-09,East,Office Supplies,1.24
+2016-12-09,East,Office Supplies,20.7
+2016-12-09,East,Office Supplies,28.9
+2016-12-09,East,Office Supplies,27.18
+2016-12-01,East,Office Supplies,465.18
+2016-12-05,East,Office Supplies,36.63
+2018-09-09,Central,Office Supplies,17.48
+2018-10-06,East,Office Supplies,8.4
+2018-01-09,Central,Furniture,498.26
+2018-12-09,West,Office Supplies,166.44
+2017-11-09,West,Office Supplies,332.94
+2017-11-09,West,Office Supplies,39.872
+2018-04-08,Central,Office Supplies,3.318
+2017-02-08,West,Furniture,136.464
+2017-02-08,West,Technology,333.576
+2017-02-08,West,Office Supplies,12.544
+2018-03-11,West,Technology,43.5
+2017-12-12,South,Technology,249.95
+2017-12-12,South,Office Supplies,49.12
+2015-07-03,West,Office Supplies,107.648
+2016-05-03,East,Furniture,99.372
+2016-05-03,East,Furniture,33.568
+2017-08-08,Central,Office Supplies,10.56
+2018-03-01,West,Office Supplies,38.88
+2018-09-10,West,Office Supplies,35.2
+2015-07-09,Central,Technology,196.776
+2015-07-09,Central,Office Supplies,2.92
+2015-07-09,Central,Furniture,200.795
+2015-07-09,Central,Technology,46.688
+2015-07-09,Central,Office Supplies,21.864
+2018-11-09,West,Furniture,32.36
+2018-11-09,West,Office Supplies,406.6
+2016-07-11,East,Furniture,715.2
+2015-07-12,South,Office Supplies,105.52
+2018-07-09,Central,Technology,13.48
+2018-07-10,Central,Office Supplies,85.52
+2016-05-09,Central,Furniture,6.16
+2016-05-09,Central,Office Supplies,36.84
+2018-05-05,West,Office Supplies,21.24
+2018-05-05,West,Office Supplies,9.552
+2018-05-05,West,Furniture,89.991
+2015-08-09,Central,Office Supplies,17.904
+2015-08-09,Central,Furniture,966.7
+2015-08-09,Central,Office Supplies,182.112
+2018-04-03,Central,Office Supplies,89.568
+2017-02-05,South,Furniture,187.056
+2018-02-10,South,Furniture,11.808
+2018-02-10,South,Furniture,9.656
+2018-02-10,South,Office Supplies,20.736
+2018-02-10,South,Office Supplies,27.36
+2018-02-10,South,Furniture,2314.116
+2018-02-10,South,Office Supplies,34.236
+2018-02-10,South,Furniture,19.76
+2016-04-12,West,Office Supplies,16.9
+2016-04-12,West,Furniture,25.08
+2015-06-01,West,Office Supplies,19.44
+2016-05-03,Central,Technology,31.92
+2017-04-09,East,Furniture,63.94
+2017-04-09,East,Office Supplies,60.6
+2017-04-09,East,Office Supplies,22.72
+2016-09-11,East,Office Supplies,244.55
+2016-09-11,East,Office Supplies,12.24
+2016-09-11,East,Technology,13.98
+2016-09-11,East,Technology,899.95
+2016-11-10,East,Technology,31.95
+2016-04-01,Central,Office Supplies,32.34
+2016-04-01,Central,Office Supplies,39.9
+2018-09-12,Central,Office Supplies,143.856
+2017-06-09,Central,Office Supplies,41.92
+2017-06-09,Central,Technology,329.584
+2017-03-09,South,Office Supplies,87.28
+2015-05-08,West,Technology,16.36
+2015-05-08,West,Office Supplies,15.78
+2015-05-08,West,Office Supplies,45.98
+2018-09-06,Central,Office Supplies,720.76
+2018-10-06,West,Technology,88.776
+2018-10-06,West,Office Supplies,11.56
+2018-10-06,West,Office Supplies,15.58
+2018-10-09,East,Office Supplies,85.056
+2018-08-04,Central,Furniture,273.96
+2018-08-04,Central,Furniture,306.9
+2015-05-12,East,Office Supplies,348.488
+2015-05-12,East,Office Supplies,172.736
+2017-05-09,Central,Office Supplies,25.92
+2017-05-09,Central,Office Supplies,15.808
+2017-05-09,Central,Office Supplies,10.368
+2018-12-03,South,Office Supplies,40.41
+2018-10-11,West,Office Supplies,26.352
+2017-09-04,West,Furniture,556.665
+2018-08-12,West,Office Supplies,87.92
+2018-08-12,West,Office Supplies,22.424
+2018-08-12,West,Office Supplies,90.48
+2018-08-12,West,Office Supplies,42.76
+2017-11-09,Central,Technology,224.75
+2015-06-10,Central,Office Supplies,15.36
+2018-03-11,South,Office Supplies,26.4
+2017-03-12,West,Technology,1649.95
+2017-03-12,West,Furniture,111.9
+2017-02-09,West,Office Supplies,46.53
+2015-05-09,South,Furniture,31.984
+2015-05-07,South,Furniture,19.52
+2015-05-07,South,Office Supplies,9.81
+2015-05-07,South,Furniture,213.216
+2017-04-04,East,Office Supplies,588.784
+2018-09-09,West,Office Supplies,6.368
+2015-12-09,Central,Office Supplies,357.93
+2015-12-09,Central,Technology,57.4
+2015-12-09,Central,Office Supplies,331.96
+2015-12-09,Central,Furniture,40.56
+2018-04-09,West,Office Supplies,13.344
+2018-04-09,West,Furniture,1478.272
+2017-09-06,West,Furniture,122.352
+2018-08-10,West,Technology,103.192
+2018-08-10,West,Technology,36.0
+2018-08-10,West,Technology,239.96
+2018-08-10,West,Office Supplies,40.68
+2015-12-12,South,Office Supplies,23.472
+2018-01-04,South,Technology,23.976
+2018-01-04,South,Office Supplies,6.264
+2018-01-04,South,Office Supplies,20.808
+2018-01-04,South,Furniture,218.352
+2016-04-09,East,Office Supplies,7.656
+2018-12-06,East,Technology,63.92
+2018-02-11,East,Furniture,3.312
+2018-02-11,East,Office Supplies,20.136
+2018-02-11,East,Office Supplies,8.856
+2018-02-11,East,Technology,859.2
+2017-08-10,West,Office Supplies,61.96
+2017-08-04,South,Office Supplies,17.92
+2016-08-10,West,Furniture,145.9
+2018-04-12,East,Furniture,239.96
+2018-04-12,East,Furniture,54.768
+2018-04-12,East,Office Supplies,13.392
+2018-04-12,East,Office Supplies,23.92
+2018-04-12,East,Technology,255.968
+2017-05-06,West,Office Supplies,21.552
+2017-05-06,West,Office Supplies,58.24
+2017-10-12,West,Office Supplies,80.28
+2016-08-05,East,Office Supplies,37.94
+2018-06-08,Central,Office Supplies,115.296
+2018-02-12,Central,Technology,2479.96
+2017-06-06,South,Technology,179.94
+2017-06-06,South,Technology,26.85
+2017-06-06,South,Technology,323.37
+2017-06-06,South,Office Supplies,59.94
+2017-06-06,South,Office Supplies,64.14
+2017-06-06,South,Office Supplies,11.67
+2017-06-06,South,Office Supplies,12.96
+2018-07-09,West,Furniture,25.16
+2018-07-09,West,Technology,126.56
+2015-12-11,Central,Office Supplies,2.672
+2015-12-11,Central,Office Supplies,16.656
+2015-12-11,Central,Technology,79.512
+2015-12-11,Central,Office Supplies,36.288
+2015-12-11,Central,Furniture,67.9932
+2018-02-10,South,Furniture,10.16
+2016-06-12,West,Office Supplies,6.48
+2016-06-12,West,Office Supplies,1325.85
+2016-06-12,West,Office Supplies,14.94
+2015-05-12,East,Office Supplies,98.376
+2015-05-12,East,Office Supplies,29.94
+2015-05-12,East,Office Supplies,17.472
+2015-05-12,East,Technology,36.738
+2015-05-12,East,Technology,179.94
+2017-12-12,West,Furniture,383.64
+2017-12-12,West,Office Supplies,56.52
+2018-09-09,West,Office Supplies,6.56
+2018-09-09,West,Furniture,243.92
+2018-09-09,West,Office Supplies,47.52
+2018-04-10,East,Furniture,19.98
+2017-09-05,East,Office Supplies,8.0
+2017-08-12,West,Office Supplies,34.05
+2017-08-12,West,Office Supplies,352.38
+2015-03-10,East,Office Supplies,55.984
+2015-03-10,East,Office Supplies,14.48
+2015-03-10,East,Technology,142.488
+2016-03-12,East,Office Supplies,590.352
+2016-06-12,West,Office Supplies,7.78
+2016-05-10,East,Technology,53.04
+2017-02-02,East,Office Supplies,117.96
+2015-11-02,South,Technology,234.45
+2015-11-02,South,Furniture,1256.22
+2015-11-02,South,Office Supplies,17.46
+2016-05-12,Central,Office Supplies,152.8
+2018-03-09,West,Office Supplies,82.56
+2018-03-09,West,Technology,284.97
+2018-02-04,East,Office Supplies,11.12
+2017-01-04,South,Furniture,7.04
+2016-04-01,South,Furniture,192.22
+2018-02-11,West,Office Supplies,19.44
+2018-06-10,East,Office Supplies,40.99
+2015-04-11,West,Office Supplies,2.94
+2017-11-06,West,Office Supplies,14.62
+2017-11-06,West,Office Supplies,53.984
+2017-11-06,West,Technology,389.97
+2016-09-06,West,Furniture,355.36
+2016-09-06,West,Technology,140.376
+2015-02-04,South,Office Supplies,15.84
+2015-02-04,South,Technology,1049.93
+2015-02-04,South,Office Supplies,154.9
+2016-05-11,West,Office Supplies,98.352
+2016-10-12,East,Office Supplies,27.36
+2016-10-12,East,Office Supplies,44.75
+2016-10-12,East,Technology,134.99
+2016-10-12,East,Office Supplies,26.4
+2016-10-12,East,Furniture,542.94
+2017-05-05,West,Furniture,71.088
+2017-05-11,Central,Office Supplies,11.84
+2018-03-11,West,Office Supplies,35.88
+2015-03-11,East,Office Supplies,11.64
+2016-08-05,East,Furniture,79.44
+2016-08-05,East,Office Supplies,357.93
+2016-08-05,East,Furniture,127.764
+2016-08-05,East,Technology,2799.944
+2016-08-05,East,Office Supplies,19.44
+2015-01-03,East,Technology,5.94
+2016-09-10,Central,Technology,619.95
+2016-09-10,Central,Technology,29.16
+2016-09-10,Central,Office Supplies,57.96
+2016-09-10,Central,Office Supplies,29.403
+2016-04-05,Central,Technology,946.344
+2018-08-12,Central,Technology,178.11
+2018-08-12,Central,Office Supplies,1089.75
+2018-08-12,Central,Office Supplies,61.06
+2018-08-12,Central,Furniture,459.92
+2018-08-12,Central,Office Supplies,27.52
+2017-08-12,South,Technology,249.584
+2017-08-12,South,Technology,68.112
+2017-08-12,South,Technology,16.56
+2017-03-02,South,Furniture,866.4
+2016-11-08,South,Furniture,46.152
+2018-12-08,West,Office Supplies,542.94
+2018-12-08,West,Furniture,54.92
+2016-03-11,East,Furniture,1448.82
+2016-10-09,West,Office Supplies,353.88
+2015-08-11,West,Technology,333.576
+2017-08-10,Central,Office Supplies,60.144
+2018-08-09,Central,Technology,85.2
+2017-12-04,West,Furniture,638.288
+2017-12-04,West,Office Supplies,13.208
+2017-04-12,East,Office Supplies,15.528
+2017-04-12,West,Office Supplies,104.85
+2015-11-11,West,Office Supplies,30.48
+2015-11-11,West,Furniture,112.648
+2016-02-04,West,Technology,71.976
+2016-12-12,West,Office Supplies,2.21
+2016-12-12,West,Office Supplies,15.52
+2016-12-12,West,Office Supplies,36.44
+2018-02-10,West,Furniture,217.764
+2018-02-10,West,Office Supplies,39.072
+2018-02-10,West,Office Supplies,22.638
+2018-02-10,West,Office Supplies,95.144
+2018-10-04,South,Furniture,12.32
+2018-10-04,South,Office Supplies,4.419
+2015-11-07,Central,Technology,575.968
+2015-11-07,Central,Office Supplies,10.368
+2018-12-05,East,Office Supplies,10.272
+2017-04-09,South,Office Supplies,12.192
+2017-04-09,South,Office Supplies,87.168
+2017-04-09,South,Office Supplies,31.744
+2017-06-02,South,Furniture,132.224
+2016-02-07,East,Office Supplies,19.44
+2018-12-05,West,Office Supplies,238.62
+2018-12-05,West,Office Supplies,7.77
+2018-12-05,West,Furniture,285.48
+2018-12-05,West,Office Supplies,19.168
+2015-02-05,East,Office Supplies,26.136
+2018-03-09,East,Office Supplies,419.4
+2018-03-09,East,Furniture,90.801
+2018-03-09,East,Furniture,181.764
+2018-03-09,East,Office Supplies,5.56
+2017-03-12,Central,Furniture,581.96
+2017-03-12,Central,Furniture,29.98
+2016-09-06,South,Office Supplies,64.2
+2016-09-06,South,Office Supplies,38.52
+2016-09-06,South,Technology,72.6
+2016-10-11,Central,Office Supplies,715.64
+2016-10-11,Central,Office Supplies,795.51
+2016-10-11,Central,Technology,549.99
+2016-10-11,Central,Office Supplies,74.76
+2016-10-11,Central,Furniture,29.22
+2015-10-09,South,Office Supplies,9.64
+2016-05-08,Central,Office Supplies,33.488
+2016-05-08,Central,Office Supplies,23.04
+2016-05-08,Central,Office Supplies,1.362
+2016-05-08,Central,Furniture,14.76
+2018-03-09,West,Furniture,239.666
+2016-01-11,South,Furniture,301.96
+2017-01-05,South,Office Supplies,109.92
+2017-01-05,South,Office Supplies,19.44
+2017-01-05,South,Office Supplies,11.16
+2015-05-08,East,Office Supplies,79.47
+2015-05-08,East,Office Supplies,4.56
+2015-05-08,East,Furniture,1133.35
+2017-04-01,East,Office Supplies,4.672
+2017-04-01,East,Office Supplies,104.58
+2017-07-11,West,Furniture,1603.136
+2018-04-06,South,Office Supplies,108.08
+2018-04-06,South,Office Supplies,9.54
+2016-07-04,East,Office Supplies,11.736
+2017-05-09,East,Office Supplies,192.16
+2018-08-10,East,Office Supplies,42.76
+2016-07-05,South,Office Supplies,45.68
+2018-10-09,South,Office Supplies,2.78
+2018-09-09,West,Office Supplies,99.87
+2015-01-11,West,Office Supplies,44.4
+2015-01-11,West,Office Supplies,21.4
+2017-03-04,Central,Furniture,71.12
+2017-03-04,Central,Technology,259.96
+2018-12-01,West,Office Supplies,9.78
+2018-06-11,West,Office Supplies,59.94
+2018-06-11,West,Office Supplies,45.36
+2018-06-11,West,Office Supplies,26.4
+2018-06-11,West,Office Supplies,41.4
+2018-06-11,West,Technology,16.95
+2017-02-12,West,Office Supplies,24.704
+2017-02-12,West,Office Supplies,59.7
+2017-02-12,West,Furniture,14.52
+2017-02-12,West,Office Supplies,104.184
+2018-03-06,West,Technology,1099.5
+2015-08-04,South,Furniture,1215.92
+2015-11-10,South,Office Supplies,7.31
+2015-11-10,South,Furniture,8.92
+2018-07-07,East,Furniture,87.21
+2018-07-07,East,Office Supplies,15.552
+2018-07-07,East,Technology,683.988
+2018-07-07,East,Office Supplies,13.392
+2018-07-07,East,Technology,16.776
+2018-07-07,East,Technology,527.92
+2017-04-07,West,Furniture,25.4
+2017-04-07,West,Technology,177.48
+2017-04-07,West,Technology,71.976
+2018-12-10,West,Technology,435.84
+2018-12-10,West,Office Supplies,5.88
+2017-06-08,West,Technology,211.168
+2018-05-03,South,Office Supplies,42.68
+2018-05-03,South,Technology,299.97
+2018-05-03,South,Office Supplies,262.24
+2018-05-03,South,Office Supplies,234.36
+2015-11-11,East,Furniture,23.968
+2015-11-11,East,Furniture,521.96
+2017-12-03,West,Office Supplies,676.55
+2017-12-03,West,Office Supplies,154.9
+2017-12-03,West,Office Supplies,30.56
+2017-12-03,West,Furniture,770.352
+2018-09-02,West,Furniture,21.12
+2015-11-11,West,Technology,575.928
+2015-11-11,West,Office Supplies,7.78
+2015-11-11,West,Office Supplies,123.92
+2018-06-02,East,Furniture,240.784
+2017-08-10,South,Office Supplies,387.72
+2015-07-09,Central,Furniture,429.9
+2015-07-09,Central,Office Supplies,32.06
+2015-07-09,Central,Furniture,161.96
+2015-07-09,Central,Office Supplies,19.86
+2017-11-12,East,Office Supplies,64.96
+2017-11-12,East,Office Supplies,13.52
+2017-11-12,East,Furniture,458.43
+2017-11-12,East,Office Supplies,387.136
+2017-11-12,East,Furniture,328.59
+2015-10-12,West,Furniture,338.352
+2015-10-12,West,Office Supplies,25.92
+2015-10-12,West,Office Supplies,91.36
+2018-07-09,West,Furniture,19.76
+2016-02-11,East,Furniture,109.764
+2018-11-12,East,Technology,128.85
+2018-01-04,South,Furniture,127.95
+2017-10-03,West,Office Supplies,14.9
+2017-10-03,West,Technology,4158.912
+2015-06-04,West,Furniture,91.96
+2015-06-04,West,Furniture,33.11
+2015-06-04,West,Office Supplies,19.44
+2015-06-04,West,Office Supplies,55.48
+2015-05-10,East,Office Supplies,91.92
+2018-06-07,South,Furniture,239.24
+2017-04-09,South,Furniture,42.6
+2017-04-09,South,Office Supplies,113.94
+2017-04-09,South,Office Supplies,129.92
+2017-04-09,South,Office Supplies,5.28
+2017-04-02,West,Furniture,14.368
+2016-03-09,West,Furniture,238.152
+2017-09-06,Central,Furniture,692.94
+2016-07-11,South,Office Supplies,16.146
+2016-07-11,South,Office Supplies,1345.485
+2015-02-03,East,Office Supplies,11.36
+2015-02-03,East,Office Supplies,36.4
+2016-10-04,East,Office Supplies,142.04
+2016-10-04,East,Office Supplies,14.67
+2016-05-04,East,Office Supplies,23.904
+2017-01-09,East,Technology,468.9
+2017-01-09,East,Technology,72.48
+2017-01-09,East,Office Supplies,10.95
+2017-01-09,East,Furniture,191.82
+2018-05-08,Central,Office Supplies,151.056
+2017-11-09,Central,Office Supplies,6.0
+2017-11-09,Central,Office Supplies,1.908
+2017-12-11,East,Furniture,1474.802
+2017-12-11,East,Office Supplies,110.096
+2017-12-11,East,Office Supplies,16.752
+2017-12-11,East,Furniture,1537.074
+2017-12-11,East,Furniture,449.372
+2018-04-12,Central,Office Supplies,61.568
+2018-03-06,West,Technology,44.75
+2018-03-06,West,Office Supplies,11.96
+2018-03-06,West,Office Supplies,3.912
+2017-04-11,West,Office Supplies,192.8
+2018-09-07,East,Office Supplies,274.8
+2018-09-07,East,Office Supplies,195.64
+2018-09-07,East,Technology,257.98
+2018-09-07,East,Office Supplies,119.04
+2017-08-04,South,Furniture,354.9
+2018-03-07,West,Office Supplies,87.92
+2017-03-08,Central,Office Supplies,81.54
+2017-03-08,Central,Technology,167.28
+2017-03-12,West,Office Supplies,772.68
+2015-02-08,Central,Office Supplies,26.7
+2015-02-08,Central,Technology,21.2
+2015-02-08,Central,Office Supplies,838.38
+2017-11-12,West,Furniture,403.92
+2016-07-08,East,Office Supplies,106.8
+2018-04-04,Central,Technology,383.84
+2018-01-12,East,Furniture,7.712
+2018-12-11,West,Office Supplies,18.24
+2018-12-11,West,Office Supplies,76.12
+2015-11-10,West,Office Supplies,7.64
+2016-05-10,West,Furniture,66.294
+2016-05-10,West,Furniture,291.168
+2015-02-11,Central,Technology,88.776
+2018-11-07,Central,Office Supplies,30.32
+2018-11-09,West,Furniture,177.568
+2018-11-09,West,Office Supplies,19.44
+2018-11-09,West,Office Supplies,71.28
+2018-11-09,West,Office Supplies,1471.96
+2018-11-09,West,Technology,79.96
+2016-12-12,West,Furniture,166.5
+2016-12-12,West,Office Supplies,360.38
+2015-02-12,Central,Office Supplies,2.394
+2015-07-04,South,Office Supplies,58.32
+2015-07-04,South,Technology,200.97
+2016-08-09,South,Furniture,21.36
+2018-09-09,Central,Office Supplies,9.856
+2016-06-09,South,Office Supplies,3.444
+2018-02-11,East,Office Supplies,384.592
+2016-12-05,West,Office Supplies,14.592
+2018-05-05,South,Office Supplies,34.5
+2017-06-10,Central,Office Supplies,28.85
+2015-03-11,South,Office Supplies,3.488
+2015-03-11,South,Office Supplies,143.856
+2016-01-10,East,Technology,311.98
+2016-01-10,East,Office Supplies,22.45
+2018-02-12,West,Technology,39.992
+2018-02-12,West,Furniture,1159.056
+2018-02-12,West,Office Supplies,179.9
+2018-11-12,Central,Technology,116.312
+2018-12-05,East,Office Supplies,5.904
+2015-08-07,West,Furniture,502.488
+2015-08-07,West,Office Supplies,196.704
+2018-02-12,South,Furniture,701.96
+2015-06-06,Central,Office Supplies,24.588
+2015-06-06,Central,Office Supplies,13.984
+2018-05-05,East,Office Supplies,6.68
+2017-04-11,West,Office Supplies,17.584
+2017-04-11,West,Furniture,104.784
+2017-04-11,West,Office Supplies,47.952
+2017-04-11,West,Furniture,650.352
+2017-04-11,West,Office Supplies,629.184
+2017-04-11,West,Office Supplies,15.176
+2015-11-09,West,Furniture,127.95
+2015-03-06,Central,Office Supplies,15.28
+2015-11-07,East,Office Supplies,49.12
+2015-11-07,East,Office Supplies,18.28
+2018-05-10,East,Technology,87.8
+2018-05-10,East,Furniture,221.382
+2018-05-10,East,Technology,5199.96
+2016-07-03,East,Technology,119.85
+2016-07-03,East,Office Supplies,30.44
+2016-07-03,East,Office Supplies,69.28
+2016-07-03,East,Technology,587.97
+2016-01-05,West,Office Supplies,12.176
+2016-01-05,West,Office Supplies,37.32
+2016-01-05,West,Office Supplies,35.06
+2018-03-09,Central,Furniture,108.4
+2018-03-11,South,Technology,361.376
+2016-06-09,East,Office Supplies,8.39
+2016-06-09,East,Technology,337.98
+2015-06-10,East,Office Supplies,83.92
+2016-10-12,West,Office Supplies,56.3
+2018-04-04,East,Technology,41.22
+2018-04-04,East,Office Supplies,240.37
+2018-04-04,East,Technology,119.02
+2017-03-10,Central,Furniture,38.08
+2018-03-10,East,Furniture,83.92
+2018-03-10,East,Office Supplies,6.63
+2018-03-10,East,Technology,371.97
+2017-07-10,East,Office Supplies,4.928
+2018-10-04,East,Technology,99.99
+2018-10-04,East,Office Supplies,286.15
+2015-08-04,West,Office Supplies,49.792
+2016-07-02,South,Office Supplies,311.15
+2016-07-02,South,Office Supplies,12.96
+2018-06-08,East,Technology,824.95
+2018-06-08,East,Office Supplies,24.64
+2018-06-08,East,Office Supplies,227.88
+2018-10-11,South,Office Supplies,11.52
+2017-08-03,East,Technology,108.576
+2017-08-03,East,Office Supplies,5.984
+2015-03-11,South,Office Supplies,25.984
+2015-03-11,South,Furniture,945.036
+2015-03-11,South,Office Supplies,14.301
+2015-03-11,South,Furniture,410.352
+2015-04-10,East,Furniture,589.41
+2016-05-03,Central,Office Supplies,7.104
+2018-04-03,Central,Furniture,103.5
+2018-04-03,Central,Office Supplies,2.464
+2018-04-03,Central,Office Supplies,8.72
+2016-08-10,Central,Office Supplies,3.44
+2015-05-08,East,Technology,135.99
+2015-05-08,East,Office Supplies,15.96
+2017-02-12,East,Office Supplies,2079.4
+2017-02-12,East,Technology,629.95
+2017-02-12,East,Furniture,72.42
+2015-06-06,Central,Office Supplies,100.24
+2018-03-06,South,Office Supplies,4.554
+2018-03-06,South,Office Supplies,5.2
+2018-03-06,South,Technology,205.992
+2018-03-06,South,Office Supplies,15.552
+2018-03-06,South,Technology,503.96
+2018-03-06,South,Office Supplies,24.472
+2018-03-06,South,Furniture,241.568
+2018-03-06,South,Technology,110.4
+2018-03-06,East,Furniture,384.768
+2018-03-06,East,Technology,78.66
+2018-03-06,East,Office Supplies,45.36
+2015-02-11,East,Technology,539.964
+2015-02-11,East,Technology,50.232
+2015-02-11,East,Office Supplies,19.242
+2017-09-10,East,Office Supplies,19.136
+2017-09-10,East,Furniture,332.832
+2018-06-03,West,Office Supplies,23.88
+2018-06-03,West,Office Supplies,11.52
+2018-06-03,West,Office Supplies,286.93
+2018-06-03,West,Technology,206.384
+2017-07-07,East,Office Supplies,10.08
+2017-07-07,East,Technology,59.994
+2017-07-07,East,Office Supplies,5.715
+2017-07-07,East,Office Supplies,9.42
+2018-04-12,Central,Office Supplies,8.8
+2018-04-12,Central,Technology,142.8
+2018-04-12,Central,Technology,399.95
+2015-01-03,Central,Furniture,634.116
+2015-01-03,Central,Office Supplies,17.472
+2016-01-11,East,Furniture,327.564
+2016-05-06,East,Furniture,1522.638
+2015-07-05,East,Office Supplies,16.14
+2015-07-05,East,Furniture,194.25
+2015-07-05,East,Office Supplies,8.64
+2015-07-05,East,Furniture,872.32
+2018-05-02,Central,Office Supplies,243.992
+2018-05-02,Central,Office Supplies,7.12
+2017-10-05,West,Office Supplies,11.96
+2018-03-03,West,Technology,1049.44
+2018-03-03,West,Furniture,170.352
+2016-06-12,South,Technology,173.94
+2017-07-08,West,Technology,179.97
+2016-04-05,Central,Office Supplies,125.93
+2015-06-06,South,Office Supplies,1.365
+2015-06-06,South,Office Supplies,62.016
+2015-02-12,East,Furniture,60.72
+2015-02-12,East,Office Supplies,146.82
+2015-02-12,East,Furniture,239.84
+2015-02-12,East,Office Supplies,15.66
+2016-10-03,East,Office Supplies,89.82
+2015-06-09,West,Furniture,41.88
+2015-06-09,West,Office Supplies,58.48
+2016-02-10,South,Office Supplies,7.38
+2017-06-05,Central,Office Supplies,54.48
+2018-06-05,South,Office Supplies,68.541
+2018-06-05,South,Technology,627.168
+2018-06-05,South,Office Supplies,122.12
+2018-05-08,Central,Office Supplies,125.88
+2018-05-08,Central,Technology,79.78
+2018-05-08,Central,Office Supplies,133.2
+2016-10-08,West,Technology,438.368
+2016-10-08,West,Technology,139.944
+2016-10-08,West,Office Supplies,133.472
+2018-08-09,Central,Office Supplies,42.616
+2018-08-09,Central,Technology,319.984
+2018-08-09,Central,Office Supplies,45.92
+2018-08-09,Central,Furniture,21.184
+2018-08-09,Central,Office Supplies,20.736
+2018-08-09,Central,Furniture,213.43
+2016-08-08,East,Office Supplies,39.66
+2016-08-08,East,Office Supplies,113.92
+2016-08-08,East,Office Supplies,447.86
+2018-12-05,East,Furniture,42.85
+2018-12-05,East,Office Supplies,6.16
+2018-12-05,East,Office Supplies,17.0
+2018-12-05,East,Technology,87.4
+2016-11-09,West,Office Supplies,265.86
+2016-05-09,South,Furniture,67.96
+2015-10-10,West,Furniture,46.872
+2018-02-09,East,Office Supplies,10.9
+2018-02-09,East,Office Supplies,79.92
+2018-02-09,East,Office Supplies,146.82
+2018-01-01,Central,Office Supplies,3.6
+2015-05-11,West,Furniture,20.04
+2018-10-03,West,Technology,111.96
+2018-02-12,Central,Office Supplies,12.16
+2018-11-08,South,Office Supplies,477.51
+2017-02-12,East,Office Supplies,415.176
+2017-02-12,East,Office Supplies,35.232
+2017-02-12,East,Office Supplies,54.96
+2017-10-09,South,Technology,519.68
+2017-09-12,West,Office Supplies,273.92
+2017-08-04,South,Office Supplies,30.0
+2017-08-04,South,Office Supplies,25.92
+2017-08-04,South,Furniture,159.92
+2018-04-09,East,Office Supplies,14.82
+2017-12-09,West,Office Supplies,10.47
+2017-12-09,West,Office Supplies,11.07
+2017-12-09,West,Office Supplies,20.704
+2018-10-08,Central,Office Supplies,177.2
+2017-04-11,South,Furniture,50.496
+2015-04-07,West,Office Supplies,177.536
+2015-04-07,West,Office Supplies,32.432
+2017-10-04,West,Office Supplies,113.76
+2017-10-04,West,Office Supplies,579.51
+2017-10-04,West,Office Supplies,150.66
+2017-10-04,West,Office Supplies,48.032
+2018-06-07,West,Furniture,122.136
+2018-11-12,East,Office Supplies,14.952
+2018-11-12,East,Office Supplies,17.94
+2018-11-12,East,Technology,116.98
+2018-02-12,South,Office Supplies,32.776
+2017-02-09,Central,Office Supplies,29.24
+2017-02-09,Central,Office Supplies,35.168
+2017-02-09,Central,Technology,1362.9
+2015-12-08,East,Office Supplies,196.21
+2018-09-12,West,Office Supplies,419.4
+2018-09-12,West,Office Supplies,13.005
+2017-04-11,West,Office Supplies,7.712
+2017-04-11,West,Office Supplies,4.176
+2017-04-11,West,Office Supplies,38.88
+2017-05-09,Central,Office Supplies,93.456
+2017-03-09,East,Furniture,344.94
+2017-03-09,East,Furniture,14.76
+2017-03-09,East,Office Supplies,12.76
+2017-03-09,East,Office Supplies,58.48
+2016-07-09,South,Office Supplies,140.736
+2017-10-11,West,Furniture,9.98
+2015-05-10,West,Technology,99.98
+2018-02-11,West,Office Supplies,168.1
+2017-02-10,Central,Office Supplies,32.48
+2017-02-10,Central,Technology,17499.95
+2017-02-10,Central,Office Supplies,735.98
+2017-02-10,Central,Office Supplies,34.37
+2017-02-10,Central,Office Supplies,33.96
+2016-10-10,Central,Office Supplies,8.016
+2017-08-09,West,Furniture,146.04
+2016-06-07,East,Office Supplies,11.12
+2018-05-02,West,Office Supplies,1640.7
+2018-05-02,West,Technology,371.2
+2016-06-12,East,Office Supplies,14.832
+2017-12-09,South,Technology,20.7
+2017-12-09,South,Office Supplies,11.34
+2017-12-09,South,Office Supplies,67.9
+2017-12-09,South,Furniture,1059.12
+2015-06-07,West,Furniture,478.48
+2017-09-05,West,Office Supplies,32.04
+2017-08-01,Central,Furniture,1565.88
+2017-08-01,Central,Office Supplies,106.05
+2018-01-12,Central,Office Supplies,10.368
+2017-05-12,Central,Office Supplies,11.952
+2017-05-09,South,Office Supplies,25.06
+2017-05-09,South,Furniture,1652.94
+2016-01-12,West,Furniture,2003.92
+2016-01-12,West,Office Supplies,32.4
+2016-01-12,West,Furniture,1913.4
+2016-01-12,West,Office Supplies,146.73
+2016-01-12,West,Office Supplies,114.2
+2018-10-09,East,Technology,37.056
+2018-10-09,East,Technology,259.896
+2016-07-09,East,Technology,559.93
+2018-02-09,Central,Office Supplies,16.0
+2018-02-09,Central,Office Supplies,5.588
+2018-02-09,Central,Office Supplies,235.92
+2018-06-12,West,Office Supplies,10.68
+2018-10-12,South,Furniture,14.76
+2018-01-08,West,Office Supplies,186.54
+2018-02-05,West,Technology,159.56
+2016-12-06,South,Technology,55.984
+2018-04-04,East,Office Supplies,16.98
+2017-02-09,Central,Furniture,84.272
+2017-05-11,West,Technology,479.72
+2016-09-11,West,Office Supplies,2.48
+2016-02-10,West,Office Supplies,11.808
+2016-02-10,West,Office Supplies,53.568
+2016-02-10,West,Technology,503.96
+2018-10-11,West,Office Supplies,7.8
+2017-10-01,West,Furniture,24.85
+2015-07-11,East,Office Supplies,5.92
+2015-07-11,East,Office Supplies,30.18
+2017-01-09,Central,Office Supplies,24.1
+2017-01-09,Central,Technology,8.78
+2017-01-09,Central,Office Supplies,376.74
+2017-01-09,Central,Office Supplies,29.52
+2017-01-09,Central,Office Supplies,11.96
+2017-01-09,Central,Office Supplies,26.4
+2018-11-11,South,Office Supplies,1158.12
+2018-11-12,Central,Office Supplies,1.392
+2016-08-11,South,Office Supplies,44.43
+2016-08-11,South,Technology,226.2
+2016-08-11,South,Furniture,186.54
+2016-08-11,South,Office Supplies,265.86
+2016-08-11,South,Office Supplies,27.9
+2016-01-11,East,Furniture,205.164
+2018-09-12,West,Furniture,148.257
+2015-11-03,South,Office Supplies,146.76
+2015-11-03,South,Technology,32.96
+2015-11-03,South,Technology,587.97
+2015-11-03,South,Office Supplies,14.94
+2018-06-02,East,Technology,227.46
+2018-06-02,East,Office Supplies,46.24
+2017-11-11,East,Office Supplies,28.14
+2017-11-11,East,Technology,36.0
+2017-11-11,East,Office Supplies,92.94
+2017-11-11,East,Furniture,245.646
+2017-11-11,East,Office Supplies,55.008
+2017-11-11,East,Office Supplies,35.232
+2018-09-11,West,Furniture,523.392
+2015-02-05,South,Technology,479.984
+2017-03-11,Central,Office Supplies,9.248
+2015-08-04,West,Furniture,99.592
+2015-08-04,West,Technology,399.96
+2017-11-12,West,Office Supplies,209.6
+2017-11-12,West,Office Supplies,23.32
+2017-11-12,West,Office Supplies,30.98
+2017-11-12,West,Technology,119.96
+2017-11-12,West,Furniture,363.92
+2017-11-12,West,Office Supplies,35.808
+2017-11-12,West,Office Supplies,122.688
+2017-11-12,West,Furniture,892.136
+2017-11-12,West,Office Supplies,50.22
+2017-11-12,West,Office Supplies,83.42
+2017-11-12,West,Office Supplies,5.872
+2016-03-02,West,Office Supplies,12.144
+2018-04-02,East,Office Supplies,32.67
+2015-06-12,West,Office Supplies,1261.33
+2015-09-08,West,Office Supplies,5.98
+2017-05-09,Central,Office Supplies,9.248
+2017-12-05,West,Office Supplies,54.9
+2017-02-09,South,Office Supplies,22.911
+2017-02-09,South,Office Supplies,309.456
+2017-02-09,South,Office Supplies,19.456
+2017-02-09,South,Furniture,472.518
+2017-02-09,South,Technology,1012.68
+2017-02-09,South,Office Supplies,17.22
+2018-03-08,West,Office Supplies,99.87
+2016-09-01,South,Office Supplies,106.32
+2016-09-01,South,Office Supplies,163.44
+2016-09-01,South,Office Supplies,42.76
+2016-09-01,South,Office Supplies,51.55
+2016-09-02,Central,Technology,479.952
+2018-06-11,East,Office Supplies,318.96
+2017-01-08,Central,Office Supplies,19.648
+2018-04-09,West,Office Supplies,421.1
+2017-05-05,West,Furniture,1685.88
+2017-05-05,West,Office Supplies,5.728
+2018-01-12,West,Office Supplies,41.86
+2018-01-12,West,Furniture,141.96
+2016-09-08,East,Furniture,10.02
+2016-09-08,East,Office Supplies,144.12
+2018-07-09,Central,Technology,113.52
+2018-07-09,Central,Furniture,135.3
+2018-11-03,East,Technology,776.85
+2018-11-03,East,Office Supplies,12.294
+2018-11-03,East,Furniture,154.764
+2018-11-03,East,Office Supplies,43.28
+2017-12-06,East,Office Supplies,92.94
+2017-12-06,East,Office Supplies,52.56
+2015-09-10,South,Office Supplies,88.768
+2016-10-12,Central,Office Supplies,53.088
+2015-04-07,South,Office Supplies,21.84
+2015-04-07,South,Office Supplies,15.6
+2018-08-10,East,Furniture,145.764
+2018-04-05,East,Office Supplies,2.202
+2018-04-05,East,Office Supplies,9.396
+2015-06-01,South,Office Supplies,12.78
+2017-12-11,West,Technology,203.976
+2017-12-11,West,Furniture,674.352
+2017-01-10,South,Office Supplies,5.388
+2017-01-10,South,Office Supplies,30.976
+2017-12-02,South,Office Supplies,1350.12
+2017-12-02,South,Office Supplies,15.92
+2016-11-08,East,Office Supplies,11.96
+2016-11-08,East,Technology,138.0
+2016-10-09,East,Office Supplies,6.08
+2018-02-10,West,Furniture,17.46
+2018-02-10,West,Technology,369.16
+2017-11-09,West,Office Supplies,2.912
+2017-11-09,West,Office Supplies,20.736
+2017-11-09,West,Office Supplies,9.568
+2017-02-06,West,Office Supplies,30.18
+2017-02-06,West,Office Supplies,51.648
+2017-02-06,West,Office Supplies,11.232
+2016-03-05,West,Office Supplies,8.82
+2016-03-05,West,Office Supplies,62.496
+2016-03-05,West,Technology,339.96
+2016-03-05,West,Office Supplies,49.568
+2018-09-01,East,Office Supplies,274.491
+2018-02-09,Central,Technology,40.68
+2017-08-03,East,Furniture,113.6
+2017-08-03,East,Office Supplies,12.96
+2017-08-03,East,Office Supplies,69.456
+2015-07-12,West,Office Supplies,8.64
+2017-10-07,East,Technology,341.991
+2018-09-02,West,Office Supplies,354.9
+2015-03-03,East,Office Supplies,15.12
+2015-03-03,East,Furniture,302.45
+2015-03-03,East,Office Supplies,44.672
+2016-04-06,West,Technology,119.98
+2016-04-06,West,Technology,989.97
+2017-12-09,Central,Office Supplies,68.52
+2018-10-06,West,Office Supplies,14.7
+2017-10-10,South,Office Supplies,20.608
+2017-10-10,South,Office Supplies,4.095
+2015-02-11,South,Technology,799.92
+2018-09-09,East,Office Supplies,25.92
+2018-09-09,East,Furniture,66.112
+2015-02-09,Central,Technology,559.71
+2018-04-12,South,Technology,649.0
+2015-04-05,Central,Office Supplies,37.84
+2015-04-05,Central,Office Supplies,5.472
+2016-10-02,East,Office Supplies,77.24
+2018-04-09,South,Furniture,97.184
+2018-04-09,South,Office Supplies,10.368
+2017-05-11,West,Technology,72.0
+2017-05-11,West,Furniture,113.888
+2017-05-11,West,Office Supplies,158.13
+2018-10-06,East,Office Supplies,14.13
+2016-10-08,Central,Office Supplies,64.75
+2016-09-10,South,Office Supplies,1.872
+2016-09-10,South,Office Supplies,11.214
+2016-09-10,South,Office Supplies,37.376
+2018-11-05,East,Office Supplies,43.92
+2018-03-09,Central,Office Supplies,8.904
+2018-03-09,Central,Technology,100.8
+2018-05-12,East,Furniture,41.96
+2018-05-12,East,Office Supplies,9.45
+2018-10-11,West,Office Supplies,400.8
+2018-10-11,West,Office Supplies,28.792
+2017-12-11,Central,Furniture,22.752
+2016-11-04,South,Furniture,67.36
+2016-11-04,South,Furniture,54.528
+2018-11-12,South,Furniture,721.875
+2018-11-12,South,Technology,73.568
+2018-11-12,South,Office Supplies,13.584
+2018-11-12,South,Furniture,64.784
+2015-03-03,Central,Office Supplies,176.772
+2018-10-11,West,Technology,111.79
+2018-06-02,West,Office Supplies,29.9
+2017-09-10,West,Office Supplies,1.408
+2017-09-10,West,Furniture,169.568
+2017-12-04,West,Office Supplies,19.44
+2017-12-04,West,Furniture,194.352
+2017-12-04,West,Office Supplies,36.624
+2016-09-03,South,Office Supplies,4.608
+2018-07-01,West,Office Supplies,153.78
+2018-07-01,West,Office Supplies,61.02
+2018-07-01,West,Office Supplies,110.11
+2018-07-01,West,Office Supplies,7.89
+2018-02-11,Central,Office Supplies,54.336
+2018-04-12,East,Office Supplies,74.352
+2018-02-05,West,Office Supplies,15.7
+2018-02-05,West,Office Supplies,59.52
+2018-02-05,West,Office Supplies,34.4
+2015-12-07,Central,Office Supplies,35.856
+2015-12-07,Central,Technology,23.84
+2017-08-09,West,Furniture,43.13
+2017-08-09,West,Office Supplies,30.87
+2018-06-08,East,Office Supplies,70.12
+2015-08-04,East,Furniture,172.11
+2018-10-04,East,Office Supplies,195.104
+2018-10-04,East,Furniture,36.672
+2015-09-08,West,Office Supplies,4.464
+2015-09-08,West,Office Supplies,9.345
+2018-02-09,West,Office Supplies,18.72
+2018-02-09,West,Furniture,236.528
+2015-09-12,Central,Office Supplies,10.688
+2015-09-12,Central,Office Supplies,237.096
+2018-03-02,Central,Office Supplies,5.184
+2018-03-02,Central,Office Supplies,65.584
+2018-03-02,Central,Furniture,22.2
+2018-03-02,Central,Office Supplies,419.4
+2018-11-11,South,Furniture,88.92
+2016-11-04,West,Technology,639.968
+2016-11-04,West,Office Supplies,52.76
+2017-08-09,West,Office Supplies,14.88
+2017-08-09,West,Office Supplies,34.24
+2017-08-09,West,Office Supplies,261.74
+2018-11-11,West,Furniture,34.92
+2017-01-07,West,Technology,1499.95
+2017-10-04,Central,Office Supplies,13.568
+2015-06-01,South,Furniture,2573.82
+2015-06-01,South,Office Supplies,609.98
+2015-06-01,South,Office Supplies,5.48
+2015-06-01,South,Technology,391.98
+2015-06-01,South,Technology,755.96
+2015-06-01,South,Office Supplies,31.12
+2015-06-01,South,Office Supplies,6.54
+2017-01-09,West,Office Supplies,12.78
+2018-05-11,West,Office Supplies,12.96
+2016-10-09,West,Furniture,106.68
+2018-11-09,Central,Office Supplies,10.272
+2018-11-09,Central,Furniture,512.19
+2018-11-09,Central,Office Supplies,1.556
+2018-08-06,Central,Office Supplies,12.176
+2015-02-11,West,Technology,46.384
+2015-02-11,West,Office Supplies,362.92
+2018-09-12,South,Office Supplies,29.36
+2018-09-12,South,Office Supplies,214.9
+2018-09-12,South,Office Supplies,15.92
+2018-09-12,South,Technology,146.45
+2018-09-12,South,Office Supplies,15.14
+2018-09-12,South,Office Supplies,5.76
+2018-09-12,South,Technology,1399.98
+2017-05-09,East,Office Supplies,8.952
+2017-05-09,East,Office Supplies,8.856
+2017-05-09,East,Furniture,85.246
+2015-10-09,West,Office Supplies,21.728
+2015-10-09,West,Furniture,1487.04
+2018-03-12,Central,Furniture,13.592
+2018-02-12,West,Office Supplies,114.288
+2018-02-12,West,Office Supplies,36.624
+2018-02-12,West,Furniture,242.352
+2018-02-12,West,Technology,49.616
+2018-02-12,West,Furniture,508.704
+2018-02-12,West,Technology,57.36
+2018-02-12,West,Furniture,906.68
+2015-10-10,Central,Technology,719.952
+2015-10-10,Central,Technology,755.944
+2015-10-10,Central,Office Supplies,11.98
+2015-10-10,Central,Office Supplies,0.898
+2017-05-09,Central,Furniture,21.204
+2015-10-05,East,Furniture,349.965
+2015-10-05,East,Office Supplies,22.32
+2015-01-11,East,Office Supplies,533.94
+2015-01-11,East,Office Supplies,167.94
+2015-01-11,East,Furniture,31.68
+2017-03-09,Central,Furniture,198.744
+2018-05-10,West,Technology,63.824
+2015-05-12,West,Office Supplies,26.46
+2015-05-12,West,Office Supplies,49.12
+2015-05-12,West,Office Supplies,15.0
+2016-08-12,West,Office Supplies,221.96
+2016-08-12,West,Technology,236.0
+2015-02-11,West,Technology,41.94
+2015-02-11,West,Technology,52.792
+2017-05-09,East,Furniture,58.248
+2017-05-09,East,Furniture,71.246
+2017-05-09,East,Office Supplies,7.872
+2017-05-09,East,Furniture,887.271
+2017-08-07,East,Office Supplies,12.96
+2018-03-05,West,Office Supplies,25.92
+2018-03-05,West,Office Supplies,22.96
+2016-08-02,Central,Office Supplies,9.54
+2016-08-02,Central,Office Supplies,5.81
+2016-08-02,Central,Office Supplies,5.76
+2017-10-12,East,Office Supplies,18.54
+2017-10-12,East,Office Supplies,679.96
+2018-02-03,East,Office Supplies,59.52
+2018-02-03,East,Office Supplies,57.96
+2018-02-03,East,Furniture,441.96
+2018-02-03,East,Office Supplies,68.04
+2017-06-10,West,Technology,703.71
+2017-06-10,West,Office Supplies,17.904
+2017-06-10,West,Office Supplies,11.976
+2017-06-10,West,Technology,67.96
+2016-05-04,West,Furniture,892.224
+2015-09-09,South,Technology,1299.99
+2018-07-08,Central,Technology,119.448
+2018-07-08,Central,Office Supplies,118.16
+2018-01-06,Central,Office Supplies,53.9
+2015-07-01,Central,Furniture,76.728
+2015-07-01,Central,Office Supplies,10.43
+2017-04-10,East,Office Supplies,30.4
+2017-04-10,East,Technology,5399.91
+2017-04-10,East,Office Supplies,119.1
+2018-06-05,West,Office Supplies,152.94
+2015-08-10,South,Technology,23.472
+2018-02-07,Central,Office Supplies,163.96
+2018-02-07,Central,Office Supplies,5.232
+2016-02-04,West,Technology,87.8
+2015-05-12,West,Office Supplies,250.26
+2018-03-11,East,Technology,40.776
+2016-06-01,West,Office Supplies,29.6
+2016-06-01,West,Office Supplies,1.938
+2018-09-09,West,Technology,159.96
+2016-05-01,East,Office Supplies,59.52
+2016-05-01,East,Office Supplies,17.48
+2016-05-01,East,Office Supplies,13.168
+2016-10-09,Central,Furniture,179.886
+2018-02-06,Central,Office Supplies,10.688
+2015-06-12,South,Office Supplies,42.208
+2018-03-12,Central,Office Supplies,10.368
+2016-03-02,South,Office Supplies,74.52
+2018-12-08,East,Office Supplies,17.52
+2018-12-08,East,Furniture,1779.9
+2018-12-08,East,Office Supplies,219.9
+2018-12-11,South,Office Supplies,26.72
+2017-01-08,West,Technology,1039.728
+2017-01-08,West,Office Supplies,45.96
+2016-08-03,Central,Office Supplies,8.568
+2017-04-11,South,Office Supplies,45.248
+2017-04-11,South,Furniture,876.3
+2017-04-11,South,Office Supplies,185.376
+2018-12-10,Central,Technology,39.984
+2016-12-12,West,Office Supplies,32.4
+2016-12-12,West,Office Supplies,97.88
+2016-12-07,Central,Technology,307.168
+2016-02-10,East,Office Supplies,26.9
+2018-01-06,East,Office Supplies,324.744
+2017-08-01,South,Office Supplies,30.828
+2017-08-01,South,Office Supplies,47.616
+2017-08-01,South,Technology,108.784
+2018-08-06,West,Furniture,1497.666
+2018-08-06,West,Technology,17.52
+2018-08-12,East,Office Supplies,592.74
+2016-03-02,East,Furniture,90.882
+2017-09-05,Central,Technology,19.136
+2017-02-05,Central,Office Supplies,18.936
+2017-02-05,Central,Office Supplies,12.672
+2017-02-05,Central,Office Supplies,5.04
+2015-09-12,Central,Office Supplies,8.448
+2015-09-12,Central,Office Supplies,20.388
+2018-07-12,South,Office Supplies,320.64
+2018-07-12,South,Technology,52.0
+2018-02-03,East,Office Supplies,18.528
+2016-12-10,West,Technology,17.9
+2016-12-10,West,Office Supplies,81.96
+2018-03-07,South,Technology,24.0
+2017-03-10,West,Office Supplies,6.16
+2017-03-10,West,Furniture,915.136
+2017-03-10,West,Office Supplies,8.56
+2017-03-10,West,Office Supplies,97.82
+2018-09-09,West,Office Supplies,31.104
+2018-09-09,West,Office Supplies,11.176
+2016-12-03,South,Office Supplies,5.04
+2018-03-12,West,Office Supplies,13.344
+2018-03-12,West,Technology,76.752
+2018-03-12,West,Technology,102.336
+2018-03-12,West,Office Supplies,10.32
+2018-03-12,West,Office Supplies,47.32
+2018-03-12,West,Furniture,23.376
+2018-03-12,West,Furniture,16.72
+2018-03-12,West,Furniture,16.192
+2016-07-11,Central,Office Supplies,76.64
+2017-03-12,West,Furniture,268.704
+2017-03-12,West,Office Supplies,21.92
+2017-03-12,West,Office Supplies,48.72
+2017-03-12,West,Furniture,205.666
+2018-04-09,Central,Office Supplies,30.384
+2016-04-07,West,Office Supplies,22.848
+2015-01-03,Central,Office Supplies,18.84
+2015-01-03,Central,Furniture,362.25
+2015-01-03,Central,Furniture,63.552
+2015-01-03,Central,Office Supplies,129.552
+2015-01-04,East,Office Supplies,66.96
+2015-01-04,East,Office Supplies,6.24
+2018-05-10,West,Furniture,435.168
+2018-05-10,West,Office Supplies,14.9
+2018-05-10,West,Office Supplies,15.8
+2018-05-10,West,Furniture,72.9
+2018-05-10,West,Furniture,206.352
+2018-05-10,West,Technology,7.992
+2017-10-10,West,Furniture,90.882
+2017-10-10,West,Technology,15.992
+2017-10-10,West,Furniture,120.784
+2015-03-01,Central,Office Supplies,16.448
+2015-10-09,East,Office Supplies,81.92
+2015-10-09,East,Furniture,254.9
+2018-03-11,West,Technology,199.75
+2018-03-11,West,Furniture,1673.184
+2015-04-05,West,Furniture,12.18
+2015-04-05,West,Office Supplies,57.68
+2016-08-11,Central,Technology,263.96
+2016-12-12,West,Technology,299.94
+2016-12-12,West,Office Supplies,25.76
+2015-01-12,East,Technology,271.9
+2015-01-12,East,Furniture,45.84
+2015-01-12,East,Furniture,9.82
+2017-07-10,West,Office Supplies,93.36
+2015-09-09,East,Furniture,60.672
+2015-09-09,East,Office Supplies,30.816
+2018-02-11,Central,Office Supplies,83.9
+2018-02-11,Central,Office Supplies,11.76
+2016-11-09,East,Furniture,210.68
+2016-11-09,East,Office Supplies,78.8
+2016-11-09,East,Technology,19.99
+2016-11-09,East,Office Supplies,772.68
+2017-07-01,Central,Furniture,23.076
+2017-07-01,Central,Office Supplies,25.92
+2018-10-07,South,Office Supplies,41.91
+2018-11-03,East,Technology,63.88
+2018-11-03,East,Furniture,26.72
+2018-03-11,South,Office Supplies,16.272
+2017-03-07,East,Office Supplies,706.86
+2017-07-11,East,Technology,263.96
+2017-07-11,East,Technology,359.97
+2017-07-11,East,Office Supplies,12.96
+2017-07-11,East,Office Supplies,116.82
+2017-07-11,East,Office Supplies,276.784
+2018-01-01,Central,Office Supplies,454.56
+2018-01-01,Central,Furniture,141.42
+2018-01-01,Central,Furniture,310.744
+2018-01-01,Central,Office Supplies,12.736
+2018-01-01,Central,Office Supplies,6.47
+2018-01-01,Central,Office Supplies,13.748
+2018-01-01,Central,Office Supplies,15.224
+2016-10-07,West,Office Supplies,39.92
+2016-07-08,East,Office Supplies,77.58
+2015-07-12,West,Office Supplies,269.36
+2016-10-12,West,Office Supplies,5.76
+2018-08-11,East,Office Supplies,109.9
+2017-10-03,West,Technology,26.85
+2017-10-03,West,Technology,3357.6
+2018-08-12,East,Furniture,215.544
+2017-01-12,Central,Furniture,248.43
+2017-01-12,Central,Office Supplies,11.648
+2017-01-12,Central,Furniture,85.246
+2018-03-10,Central,Office Supplies,20.64
+2017-11-11,West,Furniture,41.96
+2017-11-11,West,Furniture,451.152
+2017-11-11,West,Office Supplies,31.504
+2015-09-12,East,Office Supplies,30.672
+2015-09-12,East,Technology,1079.976
+2018-07-09,West,Furniture,161.568
+2016-06-02,Central,Office Supplies,2.934
+2016-06-02,Central,Technology,18.528
+2016-06-02,Central,Office Supplies,670.752
+2016-08-10,Central,Furniture,72.78
+2017-12-08,South,Furniture,562.2925
+2015-09-11,East,Furniture,56.52
+2017-05-02,West,Office Supplies,14.73
+2017-05-02,West,Office Supplies,186.54
+2017-05-02,West,Furniture,557.728
+2017-05-02,West,Technology,159.968
+2018-09-06,South,Office Supplies,49.12
+2017-04-10,East,Furniture,239.372
+2017-09-03,East,Technology,199.75
+2016-02-11,West,Furniture,96.96
+2016-02-11,West,Office Supplies,117.488
+2016-02-11,West,Office Supplies,11.952
+2016-02-11,West,Furniture,512.499
+2018-06-11,West,Furniture,2036.86
+2018-06-11,West,Furniture,449.568
+2018-06-11,West,Technology,108.96
+2015-09-07,West,Office Supplies,2.88
+2015-09-07,West,Office Supplies,41.904
+2015-09-07,West,Office Supplies,23.92
+2017-02-09,West,Technology,999.98
+2016-02-08,West,Furniture,277.5
+2017-10-12,East,Office Supplies,62.82
+2016-02-10,East,Office Supplies,19.44
+2016-02-10,East,Office Supplies,7.38
+2016-06-12,West,Office Supplies,8.96
+2018-05-09,South,Technology,89.568
+2018-05-09,South,Office Supplies,71.96
+2018-05-09,South,Office Supplies,15.552
+2016-08-11,East,Office Supplies,67.15
+2016-08-11,East,Technology,549.98
+2016-08-11,East,Furniture,11.82
+2016-08-11,East,Technology,4643.8
+2016-08-11,East,Furniture,577.764
+2018-07-09,South,Office Supplies,81.568
+2017-07-11,Central,Furniture,44.46
+2017-07-11,Central,Office Supplies,314.088
+2015-03-10,Central,Office Supplies,4.344
+2015-03-10,Central,Furniture,31.776
+2015-03-10,Central,Office Supplies,4.928
+2015-03-10,Central,Office Supplies,1.788
+2015-03-10,Central,Office Supplies,15.072
+2017-12-06,West,Office Supplies,185.88
+2017-12-06,West,Office Supplies,12.96
+2018-01-11,East,Office Supplies,189.7
+2018-01-11,East,Office Supplies,40.99
+2017-04-04,East,Furniture,82.64
+2017-04-04,East,Office Supplies,31.02
+2017-04-04,East,Technology,89.97
+2018-01-05,South,Office Supplies,3.328
+2018-01-05,South,Furniture,933.262
+2018-01-05,South,Furniture,2803.92
+2015-01-09,East,Office Supplies,23.744
+2015-01-09,East,Technology,357.0
+2015-12-08,West,Technology,806.336
+2015-12-08,West,Furniture,85.44
+2016-10-05,Central,Office Supplies,70.97
+2016-10-05,Central,Office Supplies,36.784
+2017-10-05,East,Technology,743.988
+2016-05-03,Central,Office Supplies,11.212
+2016-05-03,Central,Furniture,4.712
+2016-05-03,Central,Office Supplies,180.98
+2016-05-03,Central,Office Supplies,60.416
+2018-12-08,West,Technology,299.99
+2018-12-08,West,Office Supplies,192.16
+2018-12-08,West,Technology,242.624
+2018-12-08,West,Office Supplies,46.74
+2018-12-08,West,Technology,174.95
+2018-12-08,West,Office Supplies,100.704
+2018-09-05,South,Office Supplies,65.232
+2018-09-05,South,Furniture,207.0
+2015-12-08,South,Office Supplies,31.104
+2015-12-08,South,Office Supplies,47.96
+2015-12-08,South,Technology,158.928
+2015-12-08,South,Office Supplies,211.248
+2015-12-08,South,Office Supplies,5.552
+2015-12-08,South,Office Supplies,2.952
+2016-11-12,East,Office Supplies,10.332
+2018-03-11,West,Office Supplies,18.368
+2016-05-07,South,Furniture,4.928
+2016-05-07,South,Office Supplies,11.784
+2015-11-03,West,Office Supplies,7.98
+2018-03-11,West,Furniture,486.368
+2017-11-08,Central,Office Supplies,32.4
+2017-11-08,Central,Office Supplies,41.86
+2017-11-08,Central,Office Supplies,77.56
+2015-01-03,Central,Office Supplies,137.352
+2015-01-03,Central,Furniture,376.509
+2015-12-07,Central,Furniture,512.358
+2015-12-07,Central,Office Supplies,3.488
+2015-12-07,Central,Office Supplies,22.288
+2015-12-07,Central,Office Supplies,16.032
+2018-11-04,South,Office Supplies,1.752
+2018-11-04,South,Office Supplies,20.992
+2016-05-12,Central,Office Supplies,45.04
+2018-08-09,South,Office Supplies,61.68
+2018-08-09,South,Technology,158.376
+2018-06-10,East,Office Supplies,143.7
+2018-06-10,East,Office Supplies,6.48
+2018-07-11,East,Technology,7.88
+2017-09-03,East,Office Supplies,11.21
+2017-09-03,East,Furniture,354.9
+2017-09-03,East,Office Supplies,17.94
+2017-09-03,East,Office Supplies,51.8
+2017-02-07,South,Office Supplies,7.7
+2018-11-06,West,Office Supplies,61.44
+2018-03-05,East,Furniture,32.448
+2018-03-05,East,Office Supplies,26.388
+2018-03-05,East,Furniture,373.47
+2018-03-05,East,Office Supplies,64.2
+2018-03-05,East,Office Supplies,8.0
+2015-11-04,West,Office Supplies,87.08
+2015-11-04,West,Technology,105.584
+2015-11-04,West,Technology,217.44
+2018-02-01,Central,Office Supplies,31.744
+2018-02-01,Central,Office Supplies,5.432
+2018-02-01,Central,Furniture,913.43
+2018-02-01,Central,Office Supplies,372.144
+2015-07-09,West,Office Supplies,27.36
+2015-07-09,West,Office Supplies,20.56
+2015-07-09,West,Office Supplies,83.92
+2017-11-06,West,Furniture,902.712
+2017-10-11,West,Office Supplies,29.74
+2016-05-01,West,Office Supplies,87.36
+2016-05-01,West,Office Supplies,56.16
+2016-12-11,Central,Office Supplies,64.784
+2016-12-11,Central,Office Supplies,15.552
+2016-12-11,Central,Office Supplies,223.888
+2015-09-09,Central,Office Supplies,10.896
+2017-08-02,Central,Furniture,241.5
+2018-04-09,West,Office Supplies,11.808
+2015-01-11,East,Office Supplies,76.12
+2018-04-12,West,Office Supplies,11.76
+2017-01-12,East,Technology,137.94
+2017-01-12,East,Furniture,111.15
+2017-01-12,East,Office Supplies,901.95
+2017-01-12,East,Furniture,366.009
+2015-03-09,Central,Office Supplies,7.68
+2018-02-11,East,Furniture,155.372
+2016-05-12,East,Office Supplies,232.4
+2016-05-12,East,Furniture,164.646
+2016-05-12,East,Office Supplies,22.68
+2017-01-02,West,Office Supplies,105.52
+2018-08-07,East,Furniture,83.92
+2018-08-07,East,Technology,141.9
+2018-08-07,East,Furniture,39.98
+2018-08-07,East,Office Supplies,28.91
+2018-08-07,East,Office Supplies,174.95
+2016-11-12,West,Office Supplies,110.528
+2017-09-05,South,Office Supplies,27.86
+2018-10-03,Central,Furniture,933.408
+2018-06-04,Central,Office Supplies,106.32
+2018-09-05,West,Office Supplies,147.92
+2018-09-05,West,Office Supplies,104.28
+2018-09-05,West,Furniture,286.85
+2018-09-05,West,Office Supplies,66.96
+2018-09-05,West,Technology,199.98
+2018-12-10,East,Technology,45.0
+2018-12-10,East,Office Supplies,17.9
+2018-12-10,East,Furniture,40.48
+2018-12-10,East,Furniture,2154.9
+2016-02-10,West,Office Supplies,10.944
+2018-12-11,West,Technology,62.352
+2018-08-11,East,Furniture,274.2
+2016-10-12,East,Technology,25.488
+2017-08-12,East,Office Supplies,10.584
+2018-06-05,West,Office Supplies,84.416
+2017-06-03,East,Technology,431.94
+2017-06-03,East,Office Supplies,2.043
+2017-06-03,East,Technology,68.238
+2016-03-09,Central,Office Supplies,7.5
+2016-10-05,West,Technology,46.688
+2016-09-04,East,Office Supplies,17.94
+2016-09-04,East,Office Supplies,370.14
+2017-11-11,Central,Furniture,2678.94
+2018-09-04,East,Office Supplies,37.896
+2018-09-04,East,Office Supplies,65.584
+2017-12-03,West,Office Supplies,19.98
+2018-11-02,East,Office Supplies,20.7
+2017-02-02,South,Technology,8749.95
+2017-02-02,South,Office Supplies,36.4
+2017-02-02,South,Furniture,18.69
+2018-07-07,West,Office Supplies,5.94
+2017-02-12,West,Technology,165.6
+2015-05-03,East,Office Supplies,59.52
+2015-05-03,East,Technology,479.97
+2015-05-03,East,Office Supplies,18.62
+2015-05-03,East,Office Supplies,49.632
+2015-05-03,East,Office Supplies,97.82
+2016-01-03,West,Technology,15.984
+2016-01-03,West,Furniture,184.752
+2017-02-05,Central,Furniture,366.744
+2017-08-03,Central,Office Supplies,8.856
+2017-08-03,Central,Technology,27.96
+2017-08-03,Central,Office Supplies,146.352
+2016-11-12,Central,Technology,175.23
+2016-11-12,Central,Technology,125.99
+2016-11-12,Central,Office Supplies,23.0
+2017-02-02,Central,Furniture,73.784
+2018-05-06,South,Office Supplies,20.736
+2017-07-04,East,Office Supplies,3.64
+2018-04-06,Central,Furniture,30.336
+2018-04-12,East,Furniture,12.99
+2018-04-12,East,Furniture,182.22
+2018-04-12,East,Furniture,302.94
+2017-11-01,East,Furniture,54.992
+2017-01-04,Central,Technology,12.99
+2018-10-11,West,Furniture,241.424
+2016-07-06,East,Office Supplies,18.312
+2016-07-06,East,Office Supplies,25.92
+2016-07-06,East,Office Supplies,8.016
+2018-09-03,West,Technology,479.984
+2018-09-03,West,Office Supplies,30.84
+2015-06-08,East,Technology,199.98
+2016-05-12,West,Technology,39.0
+2016-05-12,West,Office Supplies,12.6
+2016-11-09,West,Furniture,24.64
+2017-09-12,South,Furniture,1056.86
+2017-02-04,Central,Furniture,1454.9
+2017-10-11,East,Office Supplies,31.104
+2017-06-12,East,Office Supplies,968.744
+2017-06-12,East,Office Supplies,222.352
+2017-06-12,East,Technology,479.984
+2017-03-04,Central,Office Supplies,10.272
+2018-03-07,East,Furniture,102.3
+2015-04-02,West,Office Supplies,17.248
+2018-09-12,East,Office Supplies,11.088
+2018-11-07,West,Technology,1287.45
+2018-11-07,West,Office Supplies,168.1
+2018-09-11,South,Technology,191.976
+2018-09-11,South,Technology,499.168
+2015-05-05,South,Office Supplies,11.88
+2015-05-05,South,Office Supplies,35.44
+2017-03-01,Central,Technology,30.08
+2017-03-01,Central,Technology,165.6
+2017-03-01,Central,Technology,180.96
+2015-04-06,East,Furniture,56.96
+2015-04-06,East,Office Supplies,15.56
+2015-04-06,East,Furniture,353.568
+2015-04-06,East,Furniture,13.96
+2017-09-11,West,Technology,479.97
+2017-10-09,West,Office Supplies,7.38
+2017-10-09,West,Office Supplies,14.256
+2017-10-09,West,Office Supplies,81.98
+2017-10-09,West,Office Supplies,39.624
+2018-03-03,West,Furniture,399.672
+2018-08-09,East,Office Supplies,65.12
+2018-06-11,Central,Furniture,30.56
+2016-08-12,West,Office Supplies,15.696
+2016-07-09,East,Office Supplies,70.26
+2016-07-09,East,Technology,90.0
+2016-07-09,East,Office Supplies,6.096
+2016-07-09,East,Furniture,481.176
+2016-07-09,East,Office Supplies,7.24
+2018-12-01,Central,Office Supplies,760.98
+2018-02-12,West,Office Supplies,67.86
+2016-08-11,South,Office Supplies,31.504
+2016-08-11,South,Office Supplies,5.04
+2016-08-11,South,Office Supplies,39.879
+2016-08-11,South,Furniture,4.712
+2016-05-12,South,Furniture,97.424
+2017-03-09,East,Office Supplies,30.96
+2016-12-05,Central,Furniture,21.968
+2016-12-05,Central,Technology,619.152
+2016-12-05,Central,Office Supplies,127.904
+2017-02-09,Central,Office Supplies,8.608
+2017-02-09,Central,Technology,159.56
+2017-01-12,South,Office Supplies,2104.55
+2017-01-12,South,Office Supplies,40.7
+2015-05-11,South,Technology,47.79
+2016-01-03,East,Office Supplies,3.552
+2015-01-10,West,Office Supplies,4.71
+2015-08-09,East,Furniture,172.764
+2015-08-09,East,Office Supplies,3.52
+2015-03-03,West,Furniture,626.352
+2016-03-12,West,Furniture,359.499
+2018-11-07,West,Technology,71.952
+2018-11-07,West,Office Supplies,29.8
+2017-12-06,Central,Office Supplies,64.384
+2017-12-06,Central,Furniture,6.984
+2017-12-06,Central,Office Supplies,11.264
+2017-12-06,Central,Office Supplies,15.552
+2017-12-06,Central,Furniture,379.372
+2017-12-06,Central,Office Supplies,67.536
+2017-12-06,Central,Office Supplies,1.524
+2015-07-02,East,Office Supplies,64.96
+2017-04-09,Central,Office Supplies,535.41
+2018-06-04,South,Office Supplies,8.1
+2018-08-12,East,Office Supplies,13.248
+2018-08-12,East,Technology,83.988
+2016-09-11,Central,Office Supplies,10.74
+2016-02-10,West,Furniture,11.032
+2016-02-10,West,Technology,53.04
+2018-02-02,West,Furniture,210.58
+2018-02-02,West,Office Supplies,30.96
+2018-02-02,West,Technology,239.984
+2017-05-05,South,Office Supplies,93.248
+2017-05-05,South,Technology,177.48
+2018-09-09,East,Office Supplies,17.712
+2018-09-09,East,Office Supplies,4.86
+2018-09-09,East,Office Supplies,6.258
+2016-05-10,East,Technology,288.0
+2017-12-09,West,Technology,146.952
+2017-12-09,West,Furniture,83.136
+2017-05-12,Central,Office Supplies,3.536
+2017-02-07,Central,Furniture,528.43
+2017-02-07,Central,Office Supplies,41.472
+2016-01-03,Central,Office Supplies,55.328
+2016-01-03,Central,Furniture,1227.9984
+2016-06-09,South,Office Supplies,46.62
+2017-07-07,West,Office Supplies,12.96
+2017-07-07,West,Office Supplies,45.98
+2017-06-04,East,Technology,1294.75
+2015-08-05,East,Technology,1799.97
+2017-10-11,Central,Technology,221.98
+2017-10-11,Central,Furniture,341.96
+2017-12-09,East,Furniture,40.48
+2017-08-03,Central,Office Supplies,207.144
+2017-08-03,Central,Office Supplies,13.9
+2018-03-11,South,Technology,959.984
+2018-03-11,South,Office Supplies,4.086
+2018-03-11,South,Office Supplies,55.984
+2018-03-11,South,Office Supplies,10.688
+2015-02-04,Central,Office Supplies,26.72
+2015-02-04,Central,Office Supplies,33.488
+2016-05-06,Central,Office Supplies,10.56
+2015-06-10,Central,Office Supplies,386.34
+2015-06-04,West,Office Supplies,70.95
+2015-06-04,West,Office Supplies,65.568
+2015-06-04,West,Technology,299.97
+2017-09-02,West,Technology,89.97
+2017-09-02,West,Technology,31.86
+2016-02-07,South,Technology,74.24
+2016-02-07,South,Furniture,159.84
+2016-02-07,South,Office Supplies,2.892
+2016-02-07,South,Office Supplies,9.392
+2015-08-10,East,Office Supplies,123.92
+2016-11-09,East,Office Supplies,31.05
+2016-11-09,East,Furniture,8.92
+2016-11-09,East,Office Supplies,209.6
+2016-11-09,East,Office Supplies,111.04
+2016-11-09,East,Office Supplies,38.88
+2017-04-11,West,Technology,686.4
+2018-01-12,West,Office Supplies,15.92
+2018-01-12,West,Furniture,70.68
+2018-01-12,West,Office Supplies,541.24
+2015-10-10,East,Technology,101.994
+2015-10-10,East,Office Supplies,18.264
+2018-01-12,West,Furniture,629.64
+2016-01-12,West,Furniture,2676.672
+2015-05-08,Central,Furniture,489.23
+2016-07-08,South,Technology,494.97
+2016-07-08,South,Office Supplies,25.06
+2017-01-07,East,Office Supplies,30.53
+2017-01-07,East,Technology,30.84
+2017-01-07,East,Office Supplies,75.06
+2018-04-11,South,Technology,95.976
+2018-04-11,South,Technology,143.928
+2018-04-11,South,Office Supplies,3.564
+2018-04-11,South,Office Supplies,4.928
+2017-09-05,Central,Office Supplies,856.656
+2017-09-05,Central,Office Supplies,13.184
+2017-09-05,Central,Office Supplies,48.784
+2017-09-05,Central,Office Supplies,76.64
+2017-09-05,Central,Office Supplies,18.528
+2015-02-04,South,Furniture,177.68
+2017-04-10,South,Technology,52.68
+2017-04-10,South,Furniture,11.568
+2018-11-06,South,Office Supplies,4.572
+2017-03-11,West,Office Supplies,4.158
+2017-03-11,West,Technology,179.991
+2018-10-10,Central,Furniture,239.358
+2015-07-12,West,Office Supplies,164.88
+2015-08-08,South,Furniture,155.456
+2017-05-11,South,Furniture,273.96
+2017-05-11,South,Technology,89.97
+2017-05-11,South,Furniture,756.8
+2018-06-11,Central,Office Supplies,1.248
+2017-03-11,East,Technology,72.0
+2017-03-11,East,Furniture,470.155
+2018-02-12,East,Office Supplies,19.728
+2018-02-12,East,Technology,151.188
+2015-03-11,East,Office Supplies,5.76
+2015-06-02,Central,Office Supplies,8.952
+2017-06-03,Central,Office Supplies,2.334
+2017-06-03,Central,Office Supplies,1.728
+2017-06-03,Central,Furniture,159.04
+2017-06-03,Central,Furniture,145.98
+2016-03-12,South,Furniture,77.952
+2016-03-12,South,Office Supplies,95.97
+2016-03-12,South,Technology,105.584
+2016-03-12,South,Office Supplies,9.344
+2018-01-10,West,Technology,104.75
+2018-11-11,Central,Technology,35.184
+2015-02-12,South,Technology,5.95
+2015-02-12,South,Office Supplies,15.24
+2016-05-04,West,Technology,239.94
+2016-05-04,West,Office Supplies,23.84
+2018-12-07,East,Office Supplies,3.816
+2018-01-09,West,Office Supplies,314.6
+2018-01-09,West,Furniture,283.56
+2015-02-09,South,Office Supplies,1793.98
+2016-01-10,Central,Office Supplies,2.992
+2016-01-10,Central,Technology,108.768
+2016-07-04,East,Office Supplies,25.92
+2016-07-04,East,Office Supplies,22.58
+2017-07-11,West,Technology,479.97
+2016-12-09,West,Technology,21.98
+2016-02-11,East,Furniture,2621.322
+2017-04-02,East,Technology,90.48
+2017-02-09,West,Furniture,215.976
+2017-02-09,West,Office Supplies,65.94
+2018-04-12,East,Furniture,11.352
+2016-12-06,Central,Office Supplies,24.56
+2017-04-09,Central,Office Supplies,16.56
+2017-04-09,Central,Technology,279.95
+2016-05-11,East,Office Supplies,7.218
+2016-05-11,East,Office Supplies,27.2
+2015-03-11,Central,Technology,89.97
+2018-11-09,West,Technology,143.952
+2018-11-09,West,Office Supplies,19.44
+2018-02-11,South,Office Supplies,5.56
+2016-06-02,South,Office Supplies,146.73
+2016-06-02,South,Office Supplies,29.9
+2017-10-09,West,Office Supplies,276.784
+2016-01-06,Central,Technology,299.98
+2016-01-06,Central,Office Supplies,403.68
+2016-01-06,Central,Technology,41.9
+2016-01-06,Central,Office Supplies,28.91
+2015-12-04,Central,Office Supplies,32.4
+2018-12-10,Central,Technology,369.544
+2018-12-10,Central,Office Supplies,10.368
+2018-12-10,Central,Technology,791.88
+2016-07-11,Central,Office Supplies,23.64
+2016-07-11,Central,Office Supplies,84.784
+2016-07-11,Central,Furniture,64.96
+2016-07-11,Central,Office Supplies,32.06
+2016-07-11,Central,Office Supplies,177.648
+2016-07-11,Central,Technology,287.91
+2017-07-02,West,Technology,623.96
+2017-06-06,West,Office Supplies,22.05
+2017-06-06,West,Office Supplies,99.9
+2018-04-09,West,Office Supplies,88.074
+2017-12-04,South,Office Supplies,129.552
+2017-12-04,South,Office Supplies,51.984
+2017-12-04,South,Office Supplies,10.272
+2015-02-02,South,Office Supplies,18.336
+2015-02-02,South,Technology,180.96
+2015-02-09,Central,Technology,475.944
+2017-05-09,East,Technology,43.6
+2015-01-06,Central,Office Supplies,138.56
+2015-01-06,Central,Office Supplies,65.52
+2017-01-08,East,Furniture,19.312
+2015-04-08,East,Office Supplies,101.96
+2015-04-08,East,Office Supplies,259.74
+2015-04-08,East,Technology,255.42
+2017-09-08,South,Office Supplies,4.338
+2017-09-08,South,Office Supplies,11.88
+2017-08-12,Central,Furniture,405.86
+2017-08-12,Central,Furniture,680.01
+2016-08-06,Central,Technology,2.376
+2016-08-06,Central,Office Supplies,143.128
+2017-01-12,West,Furniture,31.96
+2017-01-12,West,Office Supplies,47.9
+2017-01-12,West,Office Supplies,1112.94
+2017-01-12,West,Office Supplies,22.92
+2018-12-06,West,Technology,71.976
+2018-12-06,West,Office Supplies,19.44
+2018-07-08,West,Technology,707.88
+2018-07-08,West,Office Supplies,11.952
+2018-07-08,West,Office Supplies,31.128
+2018-07-08,West,Technology,55.76
+2018-07-08,West,Office Supplies,24.56
+2018-07-08,West,Furniture,51.75
+2018-07-08,West,Furniture,207.184
+2018-07-08,West,Office Supplies,1473.1
+2016-02-11,Central,Office Supplies,29.372
+2016-02-11,Central,Technology,344.704
+2015-10-05,West,Office Supplies,39.96
+2015-10-05,West,Technology,1432.0
+2015-10-05,West,Office Supplies,41.04
+2015-10-05,West,Furniture,256.784
+2017-01-12,West,Office Supplies,23.04
+2018-03-08,Central,Technology,39.816
+2018-03-08,West,Office Supplies,16.06
+2018-11-12,Central,Office Supplies,7.28
+2018-11-12,Central,Office Supplies,5.4
+2015-08-12,West,Furniture,39.88
+2015-08-12,West,Furniture,79.44
+2018-04-11,Central,Office Supplies,7.536
+2018-04-11,Central,Office Supplies,1.408
+2018-04-11,Central,Office Supplies,4.144
+2018-04-11,Central,Office Supplies,52.752
+2015-03-11,West,Office Supplies,6.72
+2017-02-09,West,Furniture,94.68
+2017-02-09,West,Office Supplies,23.67
+2017-02-09,West,Technology,1091.168
+2017-02-09,West,Office Supplies,18.69
+2017-02-09,West,Furniture,568.728
+2017-02-09,West,Office Supplies,7.312
+2018-11-02,East,Furniture,147.568
+2015-09-07,West,Office Supplies,14.304
+2015-09-07,West,Furniture,119.833
+2015-09-07,West,Office Supplies,5.56
+2015-09-07,West,Office Supplies,32.4
+2017-10-11,East,Office Supplies,3.64
+2017-10-11,East,Technology,881.93
+2017-02-12,Central,Office Supplies,115.84
+2018-02-03,West,Office Supplies,107.648
+2015-11-02,Central,Furniture,60.89
+2015-11-02,Central,Office Supplies,14.94
+2015-11-02,Central,Office Supplies,9.64
+2015-11-02,Central,Furniture,332.94
+2015-11-02,Central,Office Supplies,51.9
+2015-11-02,Central,Office Supplies,64.96
+2018-11-11,Central,Office Supplies,25.5
+2018-02-09,West,Furniture,215.976
+2016-09-10,Central,Furniture,389.97
+2016-09-10,Central,Office Supplies,269.91
+2015-08-02,West,Furniture,14.56
+2017-12-05,East,Furniture,10.02
+2017-12-05,East,Technology,631.96
+2018-02-09,South,Office Supplies,1577.94
+2015-10-10,West,Office Supplies,255.85
+2018-01-12,East,Office Supplies,15.936
+2018-01-12,East,Office Supplies,8.001
+2018-01-12,East,Furniture,398.972
+2018-11-09,South,Office Supplies,67.9
+2018-02-09,West,Office Supplies,11.696
+2018-02-03,Central,Office Supplies,0.556
+2018-06-03,Central,Office Supplies,4.928
+2018-06-03,Central,Office Supplies,63.488
+2016-11-11,Central,Office Supplies,418.32
+2016-11-11,Central,Office Supplies,123.858
+2017-05-04,East,Technology,118.782
+2017-05-04,East,Office Supplies,769.184
+2017-04-11,Central,Furniture,11.376
+2017-04-11,Central,Furniture,66.112
+2018-07-09,West,Furniture,80.96
+2018-07-09,West,Technology,455.712
+2018-07-09,West,Office Supplies,25.98
+2016-12-11,East,Office Supplies,15.56
+2018-11-09,South,Office Supplies,195.68
+2018-11-09,South,Office Supplies,14.2
+2018-01-05,South,Furniture,314.352
+2018-01-05,South,Office Supplies,4.608
+2016-01-12,Central,Office Supplies,19.44
+2016-01-12,Central,Office Supplies,3.64
+2016-01-12,Central,Office Supplies,18.54
+2015-08-06,East,Office Supplies,68.48
+2015-08-06,East,Office Supplies,1676.88
+2017-07-04,East,Office Supplies,37.94
+2018-07-11,East,Furniture,272.97
+2018-07-05,West,Technology,419.944
+2017-05-06,West,Office Supplies,61.38
+2017-10-05,Central,Office Supplies,7.072
+2018-11-08,East,Office Supplies,25.92
+2017-11-11,Central,Office Supplies,14.112
+2017-12-08,East,Furniture,209.148
+2017-12-08,East,Office Supplies,1591.02
+2018-10-12,East,Office Supplies,3.273
+2018-10-12,East,Furniture,87.92
+2017-10-03,West,Office Supplies,104.696
+2018-02-10,Central,Office Supplies,15.224
+2018-02-10,Central,Office Supplies,21.984
+2015-12-09,East,Furniture,3785.292
+2015-11-05,Central,Furniture,1212.96
+2015-12-10,Central,Office Supplies,22.24
+2018-07-04,South,Office Supplies,16.256
+2018-07-04,South,Technology,219.184
+2016-01-03,Central,Technology,95.84
+2015-08-09,West,Office Supplies,8.608
+2018-03-06,West,Office Supplies,136.26
+2015-09-10,West,Office Supplies,144.6
+2015-09-10,West,Technology,15.992
+2018-05-11,East,Office Supplies,164.688
+2018-05-11,East,Furniture,166.5
+2018-05-11,East,Office Supplies,12.96
+2018-05-11,East,Office Supplies,110.96
+2018-05-11,East,Technology,99.98
+2018-05-11,East,Office Supplies,11.424
+2018-05-11,East,Furniture,128.124
+2018-05-11,East,Furniture,101.4
+2015-07-09,Central,Office Supplies,13.16
+2015-07-09,Central,Office Supplies,3.828
+2015-07-09,Central,Office Supplies,304.99
+2018-06-11,Central,Office Supplies,18.16
+2017-02-12,Central,Furniture,781.864
+2017-02-12,Central,Office Supplies,30.816
+2018-12-10,East,Furniture,673.344
+2018-11-12,East,Office Supplies,6.54
+2016-01-10,West,Technology,572.8
+2017-05-08,South,Office Supplies,197.05
+2018-03-01,West,Office Supplies,2022.272
+2018-03-01,West,Office Supplies,9.12
+2018-07-11,Central,Office Supplies,38.16
+2017-03-01,Central,Furniture,1592.85
+2017-03-01,Central,Office Supplies,11.88
+2017-12-05,West,Technology,120.0
+2017-12-05,West,Office Supplies,8.67
+2018-05-11,Central,Office Supplies,4.41
+2018-05-11,Central,Office Supplies,167.94
+2018-05-11,Central,Office Supplies,67.8
+2015-05-04,Central,Office Supplies,26.7
+2015-05-04,Central,Office Supplies,40.2
+2015-05-04,Central,Office Supplies,13.89
+2015-05-04,Central,Office Supplies,689.82
+2017-06-08,East,Office Supplies,38.34
+2018-08-05,West,Office Supplies,81.08
+2017-04-02,West,Office Supplies,93.02
+2018-05-12,West,Office Supplies,83.92
+2018-05-12,West,Furniture,199.9
+2018-05-12,West,Technology,31.176
+2018-05-12,West,Office Supplies,172.752
+2018-05-12,West,Office Supplies,9.296
+2018-08-07,West,Office Supplies,52.76
+2018-12-06,Central,Furniture,8.856
+2018-07-09,East,Office Supplies,16.9
+2018-07-09,East,Office Supplies,39.96
+2016-11-05,West,Furniture,191.968
+2016-06-08,Central,Office Supplies,35.52
+2016-06-08,Central,Office Supplies,6.23
+2016-06-08,Central,Office Supplies,56.704
+2016-06-08,Central,Furniture,369.1992
+2016-03-05,West,Office Supplies,13.848
+2016-10-11,East,Office Supplies,577.584
+2016-03-12,East,Office Supplies,184.66
+2017-03-05,East,Technology,132.52
+2017-03-05,East,Office Supplies,195.64
+2017-03-05,East,Furniture,51.968
+2017-03-05,East,Technology,431.976
+2017-03-05,East,Technology,224.937
+2017-03-05,East,Office Supplies,6.0
+2016-01-06,West,Office Supplies,11.76
+2018-05-07,Central,Technology,79.96
+2017-07-06,East,Office Supplies,9.648
+2015-11-05,Central,Office Supplies,17.472
+2015-11-05,Central,Office Supplies,104.58
+2018-08-05,Central,Office Supplies,41.472
+2017-04-09,South,Office Supplies,239.5
+2016-02-11,South,Office Supplies,197.72
+2018-04-11,East,Technology,70.72
+2018-04-11,East,Office Supplies,194.352
+2018-05-12,East,Office Supplies,21.6
+2018-05-12,East,Office Supplies,11.07
+2015-11-11,West,Office Supplies,22.98
+2015-11-11,West,Technology,102.13
+2015-11-11,West,Office Supplies,2033.584
+2018-12-11,West,Office Supplies,11.56
+2015-07-03,West,Office Supplies,20.65
+2015-07-03,West,Office Supplies,204.9
+2015-07-03,West,Furniture,436.704
+2015-07-03,West,Furniture,481.568
+2018-08-06,West,Technology,89.544
+2018-08-06,West,Office Supplies,35.168
+2018-08-06,West,Office Supplies,72.588
+2017-06-06,West,Technology,3023.928
+2017-06-06,West,Technology,26.96
+2017-06-06,West,Technology,477.6
+2016-07-12,West,Office Supplies,12.96
+2018-02-04,South,Office Supplies,14.94
+2017-06-05,West,Furniture,41.6
+2018-02-01,West,Technology,16.59
+2018-04-04,East,Office Supplies,7.04
+2017-11-12,East,Office Supplies,73.536
+2015-10-06,Central,Office Supplies,491.55
+2017-11-03,East,Furniture,30.336
+2015-05-11,East,Furniture,273.568
+2015-05-11,East,Office Supplies,13.194
+2015-05-11,East,Office Supplies,1080.096
+2015-05-11,East,Technology,51.56
+2015-05-11,East,Technology,58.416
+2017-07-11,West,Office Supplies,57.584
+2017-12-08,East,Office Supplies,37.312
+2018-12-11,East,Office Supplies,221.024
+2016-05-12,Central,Office Supplies,12.224
+2018-02-12,East,Office Supplies,286.86
+2018-02-12,East,Technology,979.95
+2018-02-12,East,Office Supplies,4.36
+2016-08-11,East,Furniture,4404.9
+2015-11-11,Central,Furniture,10.984
+2015-11-11,Central,Furniture,797.944
+2017-04-03,East,Technology,159.98
+2017-11-10,Central,Office Supplies,5.344
+2017-11-10,Central,Office Supplies,27.72
+2017-01-07,West,Office Supplies,2.496
+2018-04-11,South,Office Supplies,4.3
+2018-09-12,Central,Office Supplies,54.9
+2018-07-12,West,Office Supplies,50.04
+2017-03-07,East,Office Supplies,123.92
+2016-09-05,South,Office Supplies,48.81
+2015-05-11,South,Furniture,149.9
+2016-12-01,East,Office Supplies,10.368
+2016-12-01,East,Technology,235.188
+2016-12-01,East,Technology,26.376
+2016-12-01,East,Technology,10.384
